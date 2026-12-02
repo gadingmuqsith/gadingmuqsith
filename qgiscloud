@@ -1,0 +1,3377 @@
+<!DOCTYPE qgis PUBLIC 'http://mrcc.com/qgis.dtd' 'SYSTEM'>
+<qgis saveUserFull="Gading Muqsithu R" saveDateTime="2026-10-07T17:34:34" saveUser="Gading Muqsithu R" projectname="" version="3.34.12-Prizren">
+  <homePath path=""/>
+  <title></title>
+  <transaction mode="Disabled"/>
+  <projectFlags set=""/>
+  <projectCrs>
+    <spatialrefsys nativeFormat="Wkt">
+      <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+      <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+      <srsid>3857</srsid>
+      <srid>3857</srid>
+      <authid>EPSG:3857</authid>
+      <description>WGS 84 / Pseudo-Mercator</description>
+      <projectionacronym>merc</projectionacronym>
+      <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+      <geographicflag>false</geographicflag>
+    </spatialrefsys>
+  </projectCrs>
+  <elevation-shading-renderer light-altitude="45" edl-is-active="1" hillshading-is-multidirectional="0" combined-method="0" edl-strength="1000" hillshading-z-factor="1" edl-distance="0.5" hillshading-is-active="0" edl-distance-unit="0" is-active="0" light-azimuth="315"/>
+  <layer-tree-group>
+    <customproperties>
+      <Option/>
+    </customproperties>
+    <layer-tree-layer id="Lines_b6923d8a_7a7d_49bd_94f3_14a97c25858d" source="dbname='iamovg_plifce' host=db.qgiscloud.com port=5432 user='iamovg_plifce' key='qc_id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;lines&quot; (wkb_geometry)" name="Lines" checked="Qt::Checked" expanded="1" legend_exp="" providerKey="postgres" patch_size="-1,-1" legend_split_behavior="0">
+      <customproperties>
+        <Option/>
+      </customproperties>
+    </layer-tree-layer>
+    <layer-tree-layer id="Rumah_Sakit_62f826f4_9d72_432d_b793_edbae2eaeb96" source="dbname='iamovg_plifce' host=db.qgiscloud.com port=5432 user='iamovg_plifce' key='qc_id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;rumah_sakit&quot; (wkb_geometry)" name="Rumah Sakit" checked="Qt::Checked" expanded="1" legend_exp="" providerKey="postgres" patch_size="-1,-1" legend_split_behavior="0">
+      <customproperties>
+        <Option/>
+      </customproperties>
+    </layer-tree-layer>
+    <layer-tree-layer id="ADMINISTRASIDESA_AR_25K_6f69f3d4_15a2_4744_b176_71fcb6316851" source="dbname='iamovg_plifce' host=db.qgiscloud.com port=5432 user='iamovg_plifce' key='qc_id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;administrasidesa_ar_25k&quot; (wkb_geometry)" name="ADMINISTRASIDESA_AR_25K" checked="Qt::Unchecked" expanded="1" legend_exp="" providerKey="postgres" patch_size="-1,-1" legend_split_behavior="0">
+      <customproperties>
+        <Option/>
+      </customproperties>
+    </layer-tree-layer>
+    <layer-tree-layer id="Kabupaten_d1259cd1_aa89_4f95_ac18_552b665923f3" source="dbname='iamovg_plifce' host=db.qgiscloud.com port=5432 user='iamovg_plifce' key='qc_id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;kabupaten&quot; (wkb_geometry)" name="Kabupaten" checked="Qt::Unchecked" expanded="1" legend_exp="" providerKey="postgres" patch_size="-1,-1" legend_split_behavior="0">
+      <customproperties>
+        <Option/>
+      </customproperties>
+    </layer-tree-layer>
+    <layer-tree-layer id="Satellite_7f0e8c7b_c4dd_4934_b7bf_a611505755c5" source="type=xyz&amp;url=https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}" name="Satellite" checked="Qt::Checked" expanded="1" legend_exp="" providerKey="wms" patch_size="-1,-1" legend_split_behavior="0">
+      <customproperties>
+        <Option/>
+      </customproperties>
+    </layer-tree-layer>
+    <custom-order enabled="0">
+      <item>Lines_b6923d8a_7a7d_49bd_94f3_14a97c25858d</item>
+      <item>Rumah_Sakit_62f826f4_9d72_432d_b793_edbae2eaeb96</item>
+      <item>ADMINISTRASIDESA_AR_25K_6f69f3d4_15a2_4744_b176_71fcb6316851</item>
+      <item>Kabupaten_d1259cd1_aa89_4f95_ac18_552b665923f3</item>
+      <item>Satellite_7f0e8c7b_c4dd_4934_b7bf_a611505755c5</item>
+    </custom-order>
+  </layer-tree-group>
+  <snapping-settings type="1" tolerance="12" scaleDependencyMode="0" maxScale="0" intersection-snapping="0" self-snapping="0" minScale="0" enabled="0" unit="1" mode="2">
+    <individual-layer-settings>
+      <layer-setting id="Rumah_Sakit_62f826f4_9d72_432d_b793_edbae2eaeb96" type="1" tolerance="12" maxScale="0" units="1" minScale="0" enabled="0"/>
+      <layer-setting id="Kabupaten_d1259cd1_aa89_4f95_ac18_552b665923f3" type="1" tolerance="12" maxScale="0" units="1" minScale="0" enabled="0"/>
+      <layer-setting id="ADMINISTRASIDESA_AR_25K_6f69f3d4_15a2_4744_b176_71fcb6316851" type="1" tolerance="12" maxScale="0" units="1" minScale="0" enabled="0"/>
+      <layer-setting id="Lines_b6923d8a_7a7d_49bd_94f3_14a97c25858d" type="1" tolerance="12" maxScale="0" units="1" minScale="0" enabled="0"/>
+    </individual-layer-settings>
+  </snapping-settings>
+  <relations/>
+  <polymorphicRelations/>
+  <mapcanvas annotationsVisible="1" name="theMapCanvas">
+    <units>meters</units>
+    <extent>
+      <xmin>11902896.06504613719880581</xmin>
+      <ymin>-744197.97989717766176909</ymin>
+      <xmax>12036833.91702399961650372</xmax>
+      <ymax>-609828.98615894874092191</ymax>
+    </extent>
+    <rotation>0</rotation>
+    <destinationsrs>
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+        <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+        <srsid>3857</srsid>
+        <srid>3857</srid>
+        <authid>EPSG:3857</authid>
+        <description>WGS 84 / Pseudo-Mercator</description>
+        <projectionacronym>merc</projectionacronym>
+        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </destinationsrs>
+    <rendermaptile>0</rendermaptile>
+    <expressionContextScope/>
+  </mapcanvas>
+  <projectModels/>
+  <legend updateDrawingOrder="true">
+    <legendlayer name="Lines" checked="Qt::Checked" drawingOrder="-1" showFeatureCount="0" open="true">
+      <filegroup hidden="false" open="true">
+        <legendlayerfile layerid="Lines_b6923d8a_7a7d_49bd_94f3_14a97c25858d" visible="1" isInOverview="0"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer name="Rumah Sakit" checked="Qt::Checked" drawingOrder="-1" showFeatureCount="0" open="true">
+      <filegroup hidden="false" open="true">
+        <legendlayerfile layerid="Rumah_Sakit_62f826f4_9d72_432d_b793_edbae2eaeb96" visible="1" isInOverview="0"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer name="ADMINISTRASIDESA_AR_25K" checked="Qt::Unchecked" drawingOrder="-1" showFeatureCount="0" open="true">
+      <filegroup hidden="false" open="true">
+        <legendlayerfile layerid="ADMINISTRASIDESA_AR_25K_6f69f3d4_15a2_4744_b176_71fcb6316851" visible="0" isInOverview="0"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer name="Kabupaten" checked="Qt::Unchecked" drawingOrder="-1" showFeatureCount="0" open="true">
+      <filegroup hidden="false" open="true">
+        <legendlayerfile layerid="Kabupaten_d1259cd1_aa89_4f95_ac18_552b665923f3" visible="0" isInOverview="0"/>
+      </filegroup>
+    </legendlayer>
+    <legendlayer name="Satellite" checked="Qt::Checked" drawingOrder="-1" showFeatureCount="0" open="true">
+      <filegroup hidden="false" open="true">
+        <legendlayerfile layerid="Satellite_7f0e8c7b_c4dd_4934_b7bf_a611505755c5" visible="1" isInOverview="0"/>
+      </filegroup>
+    </legendlayer>
+  </legend>
+  <mapViewDocks/>
+  <main-annotation-layer autoRefreshMode="Disabled" refreshOnNotifyMessage="" type="annotation" hasScaleBasedVisibilityFlag="0" maxScale="0" minScale="1e+08" refreshOnNotifyEnabled="0" styleCategories="AllStyleCategories" autoRefreshTime="0" legendPlaceholderImage="">
+    <id>Annotations_1cf026d2_49d6_46d4_acba_c452d5510d16</id>
+    <datasource></datasource>
+    <keywordList>
+      <value></value>
+    </keywordList>
+    <layername>Annotations</layername>
+    <srs>
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+        <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+        <srsid>3857</srsid>
+        <srid>3857</srid>
+        <authid>EPSG:3857</authid>
+        <description>WGS 84 / Pseudo-Mercator</description>
+        <projectionacronym>merc</projectionacronym>
+        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </srs>
+    <resourceMetadata>
+      <identifier></identifier>
+      <parentidentifier></parentidentifier>
+      <language></language>
+      <type></type>
+      <title></title>
+      <abstract></abstract>
+      <links/>
+      <dates/>
+      <fees></fees>
+      <encoding></encoding>
+      <crs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt></wkt>
+          <proj4></proj4>
+          <srsid>0</srsid>
+          <srid>0</srid>
+          <authid></authid>
+          <description></description>
+          <projectionacronym></projectionacronym>
+          <ellipsoidacronym></ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </crs>
+      <extent/>
+    </resourceMetadata>
+    <items/>
+    <flags>
+      <Identifiable>1</Identifiable>
+      <Removable>1</Removable>
+      <Searchable>1</Searchable>
+      <Private>0</Private>
+    </flags>
+    <customproperties>
+      <Option/>
+    </customproperties>
+    <layerOpacity>1</layerOpacity>
+    <blendMode>0</blendMode>
+    <paintEffect/>
+  </main-annotation-layer>
+  <projectlayers>
+    <maplayer autoRefreshMode="Disabled" legendPlaceholderImage="" readOnly="0" maxScale="0" autoRefreshTime="0" simplifyMaxScale="1" type="vector" simplifyDrawingHints="1" refreshOnNotifyEnabled="0" geometry="Polygon" symbologyReferenceScale="-1" minScale="100000000" wkbType="MultiPolygonZ" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" simplifyDrawingTol="1" labelsEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyLocal="1">
+      <id>ADMINISTRASIDESA_AR_25K_6f69f3d4_15a2_4744_b176_71fcb6316851</id>
+      <datasource>dbname='iamovg_plifce' host=db.qgiscloud.com port=5432 user='iamovg_plifce' password='a3e7e7c5' key='qc_id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table="public"."administrasidesa_ar_25k" (wkb_geometry)</datasource>
+      <keywordList>
+        <value></value>
+      </keywordList>
+      <layername>ADMINISTRASIDESA_AR_25K</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+          <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+          <srsid>3452</srsid>
+          <srid>4326</srid>
+          <authid>EPSG:4326</authid>
+          <description>WGS 84</description>
+          <projectionacronym>longlat</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>true</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title></title>
+        <abstract></abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+            <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+            <srsid>3452</srsid>
+            <srid>4326</srid>
+            <authid>EPSG:4326</authid>
+            <description>WGS 84</description>
+            <projectionacronym>longlat</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>true</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <metadataUrls/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal startField="" endExpression="" durationField="LUASWH" durationUnit="min" accumulate="0" endField="" enabled="0" startExpression="" fixedDuration="0" mode="0" limitMode="0">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation binding="Centroid" type="IndividualFeatures" zscale="1" respectLayerSymbol="1" extrusionEnabled="0" symbology="Line" clamping="Relative" showMarkerSymbolInSurfacePlots="0" zoffset="0" extrusion="0">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" value="" name="name"/>
+            <Option name="properties"/>
+            <Option type="QString" value="collection" name="type"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol frame_rate="10" type="line" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{49eb8f9f-f0ec-4775-b279-b967c5375590}" locked="0" enabled="1" class="SimpleLine" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="align_dash_pattern"/>
+                <Option type="QString" value="square" name="capstyle"/>
+                <Option type="QString" value="5;2" name="customdash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
+                <Option type="QString" value="MM" name="customdash_unit"/>
+                <Option type="QString" value="0" name="dash_pattern_offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
+                <Option type="QString" value="0" name="draw_inside_polygon"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="213,180,60,255" name="line_color"/>
+                <Option type="QString" value="solid" name="line_style"/>
+                <Option type="QString" value="0.6" name="line_width"/>
+                <Option type="QString" value="MM" name="line_width_unit"/>
+                <Option type="QString" value="0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="0" name="ring_filter"/>
+                <Option type="QString" value="0" name="trim_distance_end"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_end_unit"/>
+                <Option type="QString" value="0" name="trim_distance_start"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_start_unit"/>
+                <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
+                <Option type="QString" value="0" name="use_custom_dash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol frame_rate="10" type="fill" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{a06602e1-47d5-405f-9a58-e7f50a72f60f}" locked="0" enabled="1" class="SimpleFill" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale"/>
+                <Option type="QString" value="213,180,60,255" name="color"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="152,129,43,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0.2" name="outline_width"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="solid" name="style"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol frame_rate="10" type="marker" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{732d0843-48b9-484a-94ce-7dc5b49b6907}" locked="0" enabled="1" class="SimpleMarker" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="angle"/>
+                <Option type="QString" value="square" name="cap_style"/>
+                <Option type="QString" value="213,180,60,255" name="color"/>
+                <Option type="QString" value="1" name="horizontal_anchor_point"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="diamond" name="name"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="152,129,43,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0.2" name="outline_width"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="diameter" name="scale_method"/>
+                <Option type="QString" value="3" name="size"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="size_map_unit_scale"/>
+                <Option type="QString" value="MM" name="size_unit"/>
+                <Option type="QString" value="1" name="vertical_anchor_point"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <renderer-v2 type="singleSymbol" referencescale="-1" forceraster="0" enableorderby="0" symbollevels="0">
+        <symbols>
+          <symbol frame_rate="10" type="fill" name="0" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{3ee6c4c7-3062-47a3-a100-5e4fdf6fb4d7}" locked="0" enabled="1" class="SimpleFill" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale"/>
+                <Option type="QString" value="255,255,255,255" name="color"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="35,35,35,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0.26" name="outline_width"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="solid" name="style"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation/>
+        <sizescale/>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+        <selectionSymbol>
+          <symbol frame_rate="10" type="fill" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{dc11c662-8600-4042-827b-d8e1f91cb10f}" locked="0" enabled="1" class="SimpleFill" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale"/>
+                <Option type="QString" value="0,0,255,255" name="color"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="35,35,35,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0.26" name="outline_width"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="solid" name="style"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </selectionSymbol>
+      </selection>
+      <customproperties>
+        <Option type="Map">
+          <Option type="int" value="0" name="embeddedWidgets/count"/>
+          <Option type="bool" value="true" name="qgis2web/Interactive"/>
+          <Option type="bool" value="true" name="qgis2web/Visible"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/FCODE"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDBBPS"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDBPUM"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDCBPS"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDCPUM"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDEBPS"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDEPUM"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDPBPS"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDPPUM"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/LCODE"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/LUASWH"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/METADATA"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/NAMOBJ"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/REMARK"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/SHAPE_Area"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/SHAPE_Leng"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/SRS_ID"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/TIPADM"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/UUPP"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WADMKC"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WADMKD"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WADMKK"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WADMPR"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WIADKC"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WIADKD"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WIADKK"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WIADPR"/>
+          <Option type="invalid" name="variableNames"/>
+          <Option type="invalid" name="variableValues"/>
+        </Option>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <SingleCategoryDiagramRenderer diagramType="Histogram" attributeLegend="1">
+        <DiagramCategory penAlpha="255" sizeScale="3x:0,0,0,0,0,0" diagramOrientation="Up" width="15" scaleBasedVisibility="0" minScaleDenominator="0" rotationOffset="270" showAxis="1" penColor="#000000" barWidth="5" direction="0" spacingUnit="MM" opacity="1" scaleDependency="Area" minimumSize="0" sizeType="MM" backgroundAlpha="255" spacingUnitScale="3x:0,0,0,0,0,0" spacing="5" penWidth="0" lineSizeScale="3x:0,0,0,0,0,0" height="15" labelPlacementMethod="XHeight" lineSizeType="MM" backgroundColor="#ffffff" maxScaleDenominator="1e+08" enabled="0">
+          <fontProperties italic="0" strikethrough="0" description="MS Shell Dlg 2,7.9,-1,5,50,0,0,0,0,0" underline="0" style="" bold="0"/>
+          <attribute colorOpacity="1" label="" color="#000000" field=""/>
+          <axisSymbol>
+            <symbol frame_rate="10" type="line" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+              <layer id="{e18aeb1e-0724-4779-8cab-b817e356bae4}" locked="0" enabled="1" class="SimpleLine" pass="0">
+                <Option type="Map">
+                  <Option type="QString" value="0" name="align_dash_pattern"/>
+                  <Option type="QString" value="square" name="capstyle"/>
+                  <Option type="QString" value="5;2" name="customdash"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="customdash_unit"/>
+                  <Option type="QString" value="0" name="dash_pattern_offset"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
+                  <Option type="QString" value="0" name="draw_inside_polygon"/>
+                  <Option type="QString" value="bevel" name="joinstyle"/>
+                  <Option type="QString" value="35,35,35,255" name="line_color"/>
+                  <Option type="QString" value="solid" name="line_style"/>
+                  <Option type="QString" value="0.26" name="line_width"/>
+                  <Option type="QString" value="MM" name="line_width_unit"/>
+                  <Option type="QString" value="0" name="offset"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="offset_unit"/>
+                  <Option type="QString" value="0" name="ring_filter"/>
+                  <Option type="QString" value="0" name="trim_distance_end"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="trim_distance_end_unit"/>
+                  <Option type="QString" value="0" name="trim_distance_start"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="trim_distance_start_unit"/>
+                  <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
+                  <Option type="QString" value="0" name="use_custom_dash"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+                </Option>
+                <data_defined_properties>
+                  <Option type="Map">
+                    <Option type="QString" value="" name="name"/>
+                    <Option name="properties"/>
+                    <Option type="QString" value="collection" name="type"/>
+                  </Option>
+                </data_defined_properties>
+              </layer>
+            </symbol>
+          </axisSymbol>
+        </DiagramCategory>
+      </SingleCategoryDiagramRenderer>
+      <DiagramLayerSettings obstacle="0" placement="1" zIndex="0" priority="0" showAll="1" dist="0" linePlacementFlags="18">
+        <properties>
+          <Option type="Map">
+            <Option type="QString" value="" name="name"/>
+            <Option name="properties"/>
+            <Option type="QString" value="collection" name="type"/>
+          </Option>
+        </properties>
+      </DiagramLayerSettings>
+      <geometryOptions removeDuplicateNodes="0" geometryPrecision="0">
+        <activeChecks/>
+        <checkConfiguration type="Map">
+          <Option type="Map" name="QgsGeometryGapCheck">
+            <Option type="double" value="0" name="allowedGapsBuffer"/>
+            <Option type="bool" value="false" name="allowedGapsEnabled"/>
+            <Option type="QString" value="" name="allowedGapsLayer"/>
+          </Option>
+        </checkConfiguration>
+      </geometryOptions>
+      <legend type="default-vector" showLabelLegend="0"/>
+      <referencedLayers/>
+      <fieldConfiguration>
+        <field name="qc_id" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdppum" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="namobj" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="remark" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdpbps" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="fcode" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="luaswh" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="uupp" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="srs_id" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="lcode" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="metadata" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdebps" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdepum" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdcbps" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdcpum" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdbbps" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdbpum" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wadmkd" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wiadkd" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wadmkc" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wiadkc" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wadmkk" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wiadkk" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wadmpr" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wiadpr" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="tipadm" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="shape_leng" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="shape_area" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias name="" field="qc_id" index="0"/>
+        <alias name="" field="kdppum" index="1"/>
+        <alias name="" field="namobj" index="2"/>
+        <alias name="" field="remark" index="3"/>
+        <alias name="" field="kdpbps" index="4"/>
+        <alias name="" field="fcode" index="5"/>
+        <alias name="" field="luaswh" index="6"/>
+        <alias name="" field="uupp" index="7"/>
+        <alias name="" field="srs_id" index="8"/>
+        <alias name="" field="lcode" index="9"/>
+        <alias name="" field="metadata" index="10"/>
+        <alias name="" field="kdebps" index="11"/>
+        <alias name="" field="kdepum" index="12"/>
+        <alias name="" field="kdcbps" index="13"/>
+        <alias name="" field="kdcpum" index="14"/>
+        <alias name="" field="kdbbps" index="15"/>
+        <alias name="" field="kdbpum" index="16"/>
+        <alias name="" field="wadmkd" index="17"/>
+        <alias name="" field="wiadkd" index="18"/>
+        <alias name="" field="wadmkc" index="19"/>
+        <alias name="" field="wiadkc" index="20"/>
+        <alias name="" field="wadmkk" index="21"/>
+        <alias name="" field="wiadkk" index="22"/>
+        <alias name="" field="wadmpr" index="23"/>
+        <alias name="" field="wiadpr" index="24"/>
+        <alias name="" field="tipadm" index="25"/>
+        <alias name="" field="shape_leng" index="26"/>
+        <alias name="" field="shape_area" index="27"/>
+      </aliases>
+      <splitPolicies>
+        <policy field="qc_id" policy="Duplicate"/>
+        <policy field="kdppum" policy="Duplicate"/>
+        <policy field="namobj" policy="Duplicate"/>
+        <policy field="remark" policy="Duplicate"/>
+        <policy field="kdpbps" policy="Duplicate"/>
+        <policy field="fcode" policy="Duplicate"/>
+        <policy field="luaswh" policy="Duplicate"/>
+        <policy field="uupp" policy="Duplicate"/>
+        <policy field="srs_id" policy="Duplicate"/>
+        <policy field="lcode" policy="Duplicate"/>
+        <policy field="metadata" policy="Duplicate"/>
+        <policy field="kdebps" policy="Duplicate"/>
+        <policy field="kdepum" policy="Duplicate"/>
+        <policy field="kdcbps" policy="Duplicate"/>
+        <policy field="kdcpum" policy="Duplicate"/>
+        <policy field="kdbbps" policy="Duplicate"/>
+        <policy field="kdbpum" policy="Duplicate"/>
+        <policy field="wadmkd" policy="Duplicate"/>
+        <policy field="wiadkd" policy="Duplicate"/>
+        <policy field="wadmkc" policy="Duplicate"/>
+        <policy field="wiadkc" policy="Duplicate"/>
+        <policy field="wadmkk" policy="Duplicate"/>
+        <policy field="wiadkk" policy="Duplicate"/>
+        <policy field="wadmpr" policy="Duplicate"/>
+        <policy field="wiadpr" policy="Duplicate"/>
+        <policy field="tipadm" policy="Duplicate"/>
+        <policy field="shape_leng" policy="Duplicate"/>
+        <policy field="shape_area" policy="Duplicate"/>
+      </splitPolicies>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="qc_id"/>
+        <default applyOnUpdate="0" expression="" field="kdppum"/>
+        <default applyOnUpdate="0" expression="" field="namobj"/>
+        <default applyOnUpdate="0" expression="" field="remark"/>
+        <default applyOnUpdate="0" expression="" field="kdpbps"/>
+        <default applyOnUpdate="0" expression="" field="fcode"/>
+        <default applyOnUpdate="0" expression="" field="luaswh"/>
+        <default applyOnUpdate="0" expression="" field="uupp"/>
+        <default applyOnUpdate="0" expression="" field="srs_id"/>
+        <default applyOnUpdate="0" expression="" field="lcode"/>
+        <default applyOnUpdate="0" expression="" field="metadata"/>
+        <default applyOnUpdate="0" expression="" field="kdebps"/>
+        <default applyOnUpdate="0" expression="" field="kdepum"/>
+        <default applyOnUpdate="0" expression="" field="kdcbps"/>
+        <default applyOnUpdate="0" expression="" field="kdcpum"/>
+        <default applyOnUpdate="0" expression="" field="kdbbps"/>
+        <default applyOnUpdate="0" expression="" field="kdbpum"/>
+        <default applyOnUpdate="0" expression="" field="wadmkd"/>
+        <default applyOnUpdate="0" expression="" field="wiadkd"/>
+        <default applyOnUpdate="0" expression="" field="wadmkc"/>
+        <default applyOnUpdate="0" expression="" field="wiadkc"/>
+        <default applyOnUpdate="0" expression="" field="wadmkk"/>
+        <default applyOnUpdate="0" expression="" field="wiadkk"/>
+        <default applyOnUpdate="0" expression="" field="wadmpr"/>
+        <default applyOnUpdate="0" expression="" field="wiadpr"/>
+        <default applyOnUpdate="0" expression="" field="tipadm"/>
+        <default applyOnUpdate="0" expression="" field="shape_leng"/>
+        <default applyOnUpdate="0" expression="" field="shape_area"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="qc_id"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdppum"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="namobj"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="remark"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdpbps"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="fcode"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="luaswh"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="uupp"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="srs_id"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="lcode"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="metadata"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdebps"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdepum"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdcbps"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdcpum"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdbbps"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdbpum"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wadmkd"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wiadkd"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wadmkc"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wiadkc"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wadmkk"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wiadkk"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wadmpr"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wiadpr"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="tipadm"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="shape_leng"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="shape_area"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="qc_id" desc=""/>
+        <constraint exp="" field="kdppum" desc=""/>
+        <constraint exp="" field="namobj" desc=""/>
+        <constraint exp="" field="remark" desc=""/>
+        <constraint exp="" field="kdpbps" desc=""/>
+        <constraint exp="" field="fcode" desc=""/>
+        <constraint exp="" field="luaswh" desc=""/>
+        <constraint exp="" field="uupp" desc=""/>
+        <constraint exp="" field="srs_id" desc=""/>
+        <constraint exp="" field="lcode" desc=""/>
+        <constraint exp="" field="metadata" desc=""/>
+        <constraint exp="" field="kdebps" desc=""/>
+        <constraint exp="" field="kdepum" desc=""/>
+        <constraint exp="" field="kdcbps" desc=""/>
+        <constraint exp="" field="kdcpum" desc=""/>
+        <constraint exp="" field="kdbbps" desc=""/>
+        <constraint exp="" field="kdbpum" desc=""/>
+        <constraint exp="" field="wadmkd" desc=""/>
+        <constraint exp="" field="wiadkd" desc=""/>
+        <constraint exp="" field="wadmkc" desc=""/>
+        <constraint exp="" field="wiadkc" desc=""/>
+        <constraint exp="" field="wadmkk" desc=""/>
+        <constraint exp="" field="wiadkk" desc=""/>
+        <constraint exp="" field="wadmpr" desc=""/>
+        <constraint exp="" field="wiadpr" desc=""/>
+        <constraint exp="" field="tipadm" desc=""/>
+        <constraint exp="" field="shape_leng" desc=""/>
+        <constraint exp="" field="shape_area" desc=""/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions>
+        <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
+      </attributeactions>
+      <attributetableconfig sortOrder="0" sortExpression="" actionWidgetStyle="dropDown">
+        <columns>
+          <column type="field" name="KDPPUM" hidden="0" width="-1"/>
+          <column type="field" name="NAMOBJ" hidden="0" width="-1"/>
+          <column type="field" name="REMARK" hidden="0" width="-1"/>
+          <column type="field" name="KDPBPS" hidden="0" width="-1"/>
+          <column type="field" name="FCODE" hidden="0" width="-1"/>
+          <column type="field" name="LUASWH" hidden="0" width="-1"/>
+          <column type="field" name="UUPP" hidden="0" width="-1"/>
+          <column type="field" name="SRS_ID" hidden="0" width="-1"/>
+          <column type="field" name="LCODE" hidden="0" width="-1"/>
+          <column type="field" name="METADATA" hidden="0" width="-1"/>
+          <column type="field" name="KDEBPS" hidden="0" width="-1"/>
+          <column type="field" name="KDEPUM" hidden="0" width="-1"/>
+          <column type="field" name="KDCBPS" hidden="0" width="-1"/>
+          <column type="field" name="KDCPUM" hidden="0" width="-1"/>
+          <column type="field" name="KDBBPS" hidden="0" width="-1"/>
+          <column type="field" name="KDBPUM" hidden="0" width="-1"/>
+          <column type="field" name="WADMKD" hidden="0" width="-1"/>
+          <column type="field" name="WIADKD" hidden="0" width="-1"/>
+          <column type="field" name="WADMKC" hidden="0" width="-1"/>
+          <column type="field" name="WIADKC" hidden="0" width="-1"/>
+          <column type="field" name="WADMKK" hidden="0" width="-1"/>
+          <column type="field" name="WIADKK" hidden="0" width="-1"/>
+          <column type="field" name="WADMPR" hidden="0" width="-1"/>
+          <column type="field" name="WIADPR" hidden="0" width="-1"/>
+          <column type="field" name="TIPADM" hidden="0" width="-1"/>
+          <column type="field" name="SHAPE_Leng" hidden="0" width="-1"/>
+          <column type="field" name="SHAPE_Area" hidden="0" width="-1"/>
+          <column type="actions" hidden="1" width="-1"/>
+        </columns>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[# -*- coding: utf-8 -*-
+"""
+QGIS forms can have a Python function that is called when the form is
+opened.
+
+Use this function to add extra logic to your forms.
+
+Enter the name of the function in the "Python Init function"
+field.
+An example follows:
+"""
+from qgis.PyQt.QtWidgets import QWidget
+
+def my_form_open(dialog, layer, feature):
+    geom = feature.geometry()
+    control = dialog.findChild(QWidget, "MyLineEdit")
+]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable>
+        <field name="FCODE" editable="1"/>
+        <field name="KDBBPS" editable="1"/>
+        <field name="KDBPUM" editable="1"/>
+        <field name="KDCBPS" editable="1"/>
+        <field name="KDCPUM" editable="1"/>
+        <field name="KDEBPS" editable="1"/>
+        <field name="KDEPUM" editable="1"/>
+        <field name="KDPBPS" editable="1"/>
+        <field name="KDPPUM" editable="1"/>
+        <field name="LCODE" editable="1"/>
+        <field name="LUASWH" editable="1"/>
+        <field name="METADATA" editable="1"/>
+        <field name="NAMOBJ" editable="1"/>
+        <field name="REMARK" editable="1"/>
+        <field name="SHAPE_Area" editable="1"/>
+        <field name="SHAPE_Leng" editable="1"/>
+        <field name="SRS_ID" editable="1"/>
+        <field name="TIPADM" editable="1"/>
+        <field name="UUPP" editable="1"/>
+        <field name="WADMKC" editable="1"/>
+        <field name="WADMKD" editable="1"/>
+        <field name="WADMKK" editable="1"/>
+        <field name="WADMPR" editable="1"/>
+        <field name="WIADKC" editable="1"/>
+        <field name="WIADKD" editable="1"/>
+        <field name="WIADKK" editable="1"/>
+        <field name="WIADPR" editable="1"/>
+      </editable>
+      <labelOnTop>
+        <field name="FCODE" labelOnTop="0"/>
+        <field name="KDBBPS" labelOnTop="0"/>
+        <field name="KDBPUM" labelOnTop="0"/>
+        <field name="KDCBPS" labelOnTop="0"/>
+        <field name="KDCPUM" labelOnTop="0"/>
+        <field name="KDEBPS" labelOnTop="0"/>
+        <field name="KDEPUM" labelOnTop="0"/>
+        <field name="KDPBPS" labelOnTop="0"/>
+        <field name="KDPPUM" labelOnTop="0"/>
+        <field name="LCODE" labelOnTop="0"/>
+        <field name="LUASWH" labelOnTop="0"/>
+        <field name="METADATA" labelOnTop="0"/>
+        <field name="NAMOBJ" labelOnTop="0"/>
+        <field name="REMARK" labelOnTop="0"/>
+        <field name="SHAPE_Area" labelOnTop="0"/>
+        <field name="SHAPE_Leng" labelOnTop="0"/>
+        <field name="SRS_ID" labelOnTop="0"/>
+        <field name="TIPADM" labelOnTop="0"/>
+        <field name="UUPP" labelOnTop="0"/>
+        <field name="WADMKC" labelOnTop="0"/>
+        <field name="WADMKD" labelOnTop="0"/>
+        <field name="WADMKK" labelOnTop="0"/>
+        <field name="WADMPR" labelOnTop="0"/>
+        <field name="WIADKC" labelOnTop="0"/>
+        <field name="WIADKD" labelOnTop="0"/>
+        <field name="WIADKK" labelOnTop="0"/>
+        <field name="WIADPR" labelOnTop="0"/>
+      </labelOnTop>
+      <reuseLastValue>
+        <field name="FCODE" reuseLastValue="0"/>
+        <field name="KDBBPS" reuseLastValue="0"/>
+        <field name="KDBPUM" reuseLastValue="0"/>
+        <field name="KDCBPS" reuseLastValue="0"/>
+        <field name="KDCPUM" reuseLastValue="0"/>
+        <field name="KDEBPS" reuseLastValue="0"/>
+        <field name="KDEPUM" reuseLastValue="0"/>
+        <field name="KDPBPS" reuseLastValue="0"/>
+        <field name="KDPPUM" reuseLastValue="0"/>
+        <field name="LCODE" reuseLastValue="0"/>
+        <field name="LUASWH" reuseLastValue="0"/>
+        <field name="METADATA" reuseLastValue="0"/>
+        <field name="NAMOBJ" reuseLastValue="0"/>
+        <field name="REMARK" reuseLastValue="0"/>
+        <field name="SHAPE_Area" reuseLastValue="0"/>
+        <field name="SHAPE_Leng" reuseLastValue="0"/>
+        <field name="SRS_ID" reuseLastValue="0"/>
+        <field name="TIPADM" reuseLastValue="0"/>
+        <field name="UUPP" reuseLastValue="0"/>
+        <field name="WADMKC" reuseLastValue="0"/>
+        <field name="WADMKD" reuseLastValue="0"/>
+        <field name="WADMKK" reuseLastValue="0"/>
+        <field name="WADMPR" reuseLastValue="0"/>
+        <field name="WIADKC" reuseLastValue="0"/>
+        <field name="WIADKD" reuseLastValue="0"/>
+        <field name="WIADKK" reuseLastValue="0"/>
+        <field name="WIADPR" reuseLastValue="0"/>
+      </reuseLastValue>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression>"KDPPUM"</previewExpression>
+      <mapTip enabled="1"></mapTip>
+    </maplayer>
+    <maplayer autoRefreshMode="Disabled" legendPlaceholderImage="" readOnly="0" maxScale="0" autoRefreshTime="0" simplifyMaxScale="1" type="vector" simplifyDrawingHints="1" refreshOnNotifyEnabled="0" geometry="Polygon" symbologyReferenceScale="-1" minScale="100000000" wkbType="MultiPolygon" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" simplifyDrawingTol="1" labelsEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyLocal="1">
+      <id>Kabupaten_d1259cd1_aa89_4f95_ac18_552b665923f3</id>
+      <datasource>dbname='iamovg_plifce' host=db.qgiscloud.com port=5432 user='iamovg_plifce' password='a3e7e7c5' key='qc_id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table="public"."kabupaten" (wkb_geometry)</datasource>
+      <keywordList>
+        <value></value>
+      </keywordList>
+      <layername>Kabupaten</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+          <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+          <srsid>3857</srsid>
+          <srid>3857</srid>
+          <authid>EPSG:3857</authid>
+          <description>WGS 84 / Pseudo-Mercator</description>
+          <projectionacronym>merc</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title></title>
+        <abstract></abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+            <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+            <srsid>3857</srsid>
+            <srid>3857</srid>
+            <authid>EPSG:3857</authid>
+            <description>WGS 84 / Pseudo-Mercator</description>
+            <projectionacronym>merc</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <metadataUrls/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal startField="" endExpression="" durationField="" durationUnit="min" accumulate="0" endField="" enabled="0" startExpression="" fixedDuration="0" mode="0" limitMode="0">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation binding="Centroid" type="IndividualFeatures" zscale="1" respectLayerSymbol="1" extrusionEnabled="0" symbology="Line" clamping="Terrain" showMarkerSymbolInSurfacePlots="0" zoffset="0" extrusion="0">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" value="" name="name"/>
+            <Option name="properties"/>
+            <Option type="QString" value="collection" name="type"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol frame_rate="10" type="line" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{d2e802c7-1a6b-4700-b440-f2790b4df6c9}" locked="0" enabled="1" class="SimpleLine" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="align_dash_pattern"/>
+                <Option type="QString" value="square" name="capstyle"/>
+                <Option type="QString" value="5;2" name="customdash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
+                <Option type="QString" value="MM" name="customdash_unit"/>
+                <Option type="QString" value="0" name="dash_pattern_offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
+                <Option type="QString" value="0" name="draw_inside_polygon"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="133,182,111,255" name="line_color"/>
+                <Option type="QString" value="solid" name="line_style"/>
+                <Option type="QString" value="0.6" name="line_width"/>
+                <Option type="QString" value="MM" name="line_width_unit"/>
+                <Option type="QString" value="0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="0" name="ring_filter"/>
+                <Option type="QString" value="0" name="trim_distance_end"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_end_unit"/>
+                <Option type="QString" value="0" name="trim_distance_start"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_start_unit"/>
+                <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
+                <Option type="QString" value="0" name="use_custom_dash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol frame_rate="10" type="fill" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{bdf3299b-6cc5-440f-acf8-d0ca3c33c1f1}" locked="0" enabled="1" class="SimpleFill" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale"/>
+                <Option type="QString" value="133,182,111,255" name="color"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="95,130,79,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0.2" name="outline_width"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="solid" name="style"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol frame_rate="10" type="marker" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{39d1c0fd-d86d-49a6-a4a4-67780cdad5a7}" locked="0" enabled="1" class="SimpleMarker" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="angle"/>
+                <Option type="QString" value="square" name="cap_style"/>
+                <Option type="QString" value="133,182,111,255" name="color"/>
+                <Option type="QString" value="1" name="horizontal_anchor_point"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="diamond" name="name"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="95,130,79,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0.2" name="outline_width"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="diameter" name="scale_method"/>
+                <Option type="QString" value="3" name="size"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="size_map_unit_scale"/>
+                <Option type="QString" value="MM" name="size_unit"/>
+                <Option type="QString" value="1" name="vertical_anchor_point"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <renderer-v2 type="singleSymbol" referencescale="-1" forceraster="0" enableorderby="0" symbollevels="0">
+        <symbols>
+          <symbol frame_rate="10" type="fill" name="0" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{da6c43dc-e41b-44e3-85fc-36dac880e1ef}" locked="0" enabled="1" class="SimpleFill" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale"/>
+                <Option type="QString" value="255,255,0,255" name="color"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="110,110,110,255" name="outline_color"/>
+                <Option type="QString" value="no" name="outline_style"/>
+                <Option type="QString" value="0" name="outline_width"/>
+                <Option type="QString" value="Point" name="outline_width_unit"/>
+                <Option type="QString" value="solid" name="style"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation/>
+        <sizescale/>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+      </selection>
+      <customproperties>
+        <Option type="Map">
+          <Option type="bool" value="true" name="qgis2web/Interactive"/>
+          <Option type="bool" value="true" name="qgis2web/Visible"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/AREA"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/ID"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/Jml_Penddk"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/LAYER"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/OBJECTID"/>
+        </Option>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <geometryOptions removeDuplicateNodes="0" geometryPrecision="0">
+        <activeChecks type="StringList">
+          <Option type="QString" value=""/>
+        </activeChecks>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend type="default-vector" showLabelLegend="0"/>
+      <referencedLayers/>
+      <fieldConfiguration>
+        <field name="qc_id" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="objectid" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="area" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="layer" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="jml_penddk" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="id" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias name="" field="qc_id" index="0"/>
+        <alias name="" field="objectid" index="1"/>
+        <alias name="" field="area" index="2"/>
+        <alias name="" field="layer" index="3"/>
+        <alias name="" field="jml_penddk" index="4"/>
+        <alias name="" field="id" index="5"/>
+      </aliases>
+      <splitPolicies>
+        <policy field="qc_id" policy="Duplicate"/>
+        <policy field="objectid" policy="Duplicate"/>
+        <policy field="area" policy="Duplicate"/>
+        <policy field="layer" policy="Duplicate"/>
+        <policy field="jml_penddk" policy="Duplicate"/>
+        <policy field="id" policy="Duplicate"/>
+      </splitPolicies>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="qc_id"/>
+        <default applyOnUpdate="0" expression="" field="objectid"/>
+        <default applyOnUpdate="0" expression="" field="area"/>
+        <default applyOnUpdate="0" expression="" field="layer"/>
+        <default applyOnUpdate="0" expression="" field="jml_penddk"/>
+        <default applyOnUpdate="0" expression="" field="id"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="qc_id"/>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="objectid"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="area"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="layer"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="jml_penddk"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="id"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="qc_id" desc=""/>
+        <constraint exp="" field="objectid" desc=""/>
+        <constraint exp="" field="area" desc=""/>
+        <constraint exp="" field="layer" desc=""/>
+        <constraint exp="" field="jml_penddk" desc=""/>
+        <constraint exp="" field="id" desc=""/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions>
+        <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
+      </attributeactions>
+      <attributetableconfig sortOrder="0" sortExpression="" actionWidgetStyle="dropDown">
+        <columns/>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable/>
+      <labelOnTop/>
+      <reuseLastValue/>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression></previewExpression>
+      <mapTip enabled="1"></mapTip>
+    </maplayer>
+    <maplayer autoRefreshMode="Disabled" legendPlaceholderImage="" readOnly="0" maxScale="0" autoRefreshTime="0" simplifyMaxScale="1" type="vector" simplifyDrawingHints="1" refreshOnNotifyEnabled="0" geometry="Line" symbologyReferenceScale="-1" minScale="100000000" wkbType="MultiLineStringZ" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" simplifyDrawingTol="1" labelsEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyLocal="1">
+      <extent>
+        <xmin>106.54878258200005803</xmin>
+        <ymin>-6.25610113199992668</ymin>
+        <xmax>106.74861164800000779</xmax>
+        <ymax>-6.09712124199997163</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>106.54878258200005803</xmin>
+        <ymin>-6.25610113199992668</ymin>
+        <xmax>106.74861164800000779</xmax>
+        <ymax>-6.09712124199997163</ymax>
+      </wgs84extent>
+      <id>Lines_b6923d8a_7a7d_49bd_94f3_14a97c25858d</id>
+      <datasource>dbname='iamovg_plifce' host=db.qgiscloud.com port=5432 user='iamovg_plifce' password='a3e7e7c5' key='qc_id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table="public"."lines" (wkb_geometry)</datasource>
+      <keywordList>
+        <value></value>
+      </keywordList>
+      <layername>Lines</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+          <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+          <srsid>3452</srsid>
+          <srid>4326</srid>
+          <authid>EPSG:4326</authid>
+          <description>WGS 84</description>
+          <projectionacronym>longlat</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>true</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title></title>
+        <abstract></abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+            <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+            <srsid>3452</srsid>
+            <srid>4326</srid>
+            <authid>EPSG:4326</authid>
+            <description>WGS 84</description>
+            <projectionacronym>longlat</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>true</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <metadataUrls/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal startField="" endExpression="" durationField="LUASWH" durationUnit="min" accumulate="0" endField="" enabled="0" startExpression="" fixedDuration="0" mode="0" limitMode="0">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation binding="Centroid" type="IndividualFeatures" zscale="1" respectLayerSymbol="1" extrusionEnabled="0" symbology="Line" clamping="Relative" showMarkerSymbolInSurfacePlots="0" zoffset="0" extrusion="0">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" value="" name="name"/>
+            <Option name="properties"/>
+            <Option type="QString" value="collection" name="type"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol frame_rate="10" type="line" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{36a8236e-2ea3-4824-9fba-b18e2197229e}" locked="0" enabled="1" class="SimpleLine" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="align_dash_pattern"/>
+                <Option type="QString" value="square" name="capstyle"/>
+                <Option type="QString" value="5;2" name="customdash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
+                <Option type="QString" value="MM" name="customdash_unit"/>
+                <Option type="QString" value="0" name="dash_pattern_offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
+                <Option type="QString" value="0" name="draw_inside_polygon"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="243,166,178,255" name="line_color"/>
+                <Option type="QString" value="solid" name="line_style"/>
+                <Option type="QString" value="0.6" name="line_width"/>
+                <Option type="QString" value="MM" name="line_width_unit"/>
+                <Option type="QString" value="0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="0" name="ring_filter"/>
+                <Option type="QString" value="0" name="trim_distance_end"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_end_unit"/>
+                <Option type="QString" value="0" name="trim_distance_start"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_start_unit"/>
+                <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
+                <Option type="QString" value="0" name="use_custom_dash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol frame_rate="10" type="fill" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{8b694e10-390c-4b1b-b15c-9da45cc54ee1}" locked="0" enabled="1" class="SimpleFill" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale"/>
+                <Option type="QString" value="243,166,178,255" name="color"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="174,119,127,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0.2" name="outline_width"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="solid" name="style"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol frame_rate="10" type="marker" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{0e3fdaa6-a18e-485d-8eb0-b07d98459838}" locked="0" enabled="1" class="SimpleMarker" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="angle"/>
+                <Option type="QString" value="square" name="cap_style"/>
+                <Option type="QString" value="243,166,178,255" name="color"/>
+                <Option type="QString" value="1" name="horizontal_anchor_point"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="diamond" name="name"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="174,119,127,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0.2" name="outline_width"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="diameter" name="scale_method"/>
+                <Option type="QString" value="3" name="size"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="size_map_unit_scale"/>
+                <Option type="QString" value="MM" name="size_unit"/>
+                <Option type="QString" value="1" name="vertical_anchor_point"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <renderer-v2 type="singleSymbol" referencescale="-1" forceraster="0" enableorderby="0" symbollevels="0">
+        <symbols>
+          <symbol frame_rate="10" type="line" name="0" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{772b10fb-fee0-461e-99c5-b5f661cde7ba}" locked="0" enabled="1" class="SimpleLine" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="align_dash_pattern"/>
+                <Option type="QString" value="square" name="capstyle"/>
+                <Option type="QString" value="5;2" name="customdash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
+                <Option type="QString" value="MM" name="customdash_unit"/>
+                <Option type="QString" value="0" name="dash_pattern_offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
+                <Option type="QString" value="0" name="draw_inside_polygon"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="0,0,0,255" name="line_color"/>
+                <Option type="QString" value="solid" name="line_style"/>
+                <Option type="QString" value="0.3" name="line_width"/>
+                <Option type="QString" value="MM" name="line_width_unit"/>
+                <Option type="QString" value="0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="0" name="ring_filter"/>
+                <Option type="QString" value="0" name="trim_distance_end"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_end_unit"/>
+                <Option type="QString" value="0" name="trim_distance_start"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_start_unit"/>
+                <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
+                <Option type="QString" value="0" name="use_custom_dash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation/>
+        <sizescale/>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+        <selectionSymbol>
+          <symbol frame_rate="10" type="line" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{c49bb4ac-42cc-4c64-9ebc-cba5f46871bf}" locked="0" enabled="1" class="SimpleLine" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="align_dash_pattern"/>
+                <Option type="QString" value="square" name="capstyle"/>
+                <Option type="QString" value="5;2" name="customdash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
+                <Option type="QString" value="MM" name="customdash_unit"/>
+                <Option type="QString" value="0" name="dash_pattern_offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
+                <Option type="QString" value="0" name="draw_inside_polygon"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="35,35,35,255" name="line_color"/>
+                <Option type="QString" value="solid" name="line_style"/>
+                <Option type="QString" value="0.26" name="line_width"/>
+                <Option type="QString" value="MM" name="line_width_unit"/>
+                <Option type="QString" value="0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="0" name="ring_filter"/>
+                <Option type="QString" value="0" name="trim_distance_end"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_end_unit"/>
+                <Option type="QString" value="0" name="trim_distance_start"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_start_unit"/>
+                <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
+                <Option type="QString" value="0" name="use_custom_dash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </selectionSymbol>
+      </selection>
+      <customproperties>
+        <Option type="Map">
+          <Option type="bool" value="false" name="OnConvertFormatRegeneratePrimaryKey"/>
+          <Option type="int" value="0" name="embeddedWidgets/count"/>
+          <Option type="bool" value="true" name="qgis2web/Interactive"/>
+          <Option type="bool" value="true" name="qgis2web/Visible"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/FCODE"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDBBPS"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDBPUM"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDCBPS"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDCPUM"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDEBPS"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDEPUM"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDPBPS"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/KDPPUM"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/LCODE"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/LUASWH"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/METADATA"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/NAMOBJ"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/REMARK"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/SHAPE_Area"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/SHAPE_Leng"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/SRS_ID"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/TIPADM"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/UUPP"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WADMKC"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WADMKD"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WADMKK"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WADMPR"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WIADKC"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WIADKD"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WIADKK"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/WIADPR"/>
+          <Option type="invalid" name="variableNames"/>
+          <Option type="invalid" name="variableValues"/>
+        </Option>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <SingleCategoryDiagramRenderer diagramType="Histogram" attributeLegend="1">
+        <DiagramCategory penAlpha="255" sizeScale="3x:0,0,0,0,0,0" diagramOrientation="Up" width="15" scaleBasedVisibility="0" minScaleDenominator="0" rotationOffset="270" showAxis="1" penColor="#000000" barWidth="5" direction="0" spacingUnit="MM" opacity="1" scaleDependency="Area" minimumSize="0" sizeType="MM" backgroundAlpha="255" spacingUnitScale="3x:0,0,0,0,0,0" spacing="5" penWidth="0" lineSizeScale="3x:0,0,0,0,0,0" height="15" labelPlacementMethod="XHeight" lineSizeType="MM" backgroundColor="#ffffff" maxScaleDenominator="1e+08" enabled="0">
+          <fontProperties italic="0" strikethrough="0" description="MS Shell Dlg 2,7.9,-1,5,50,0,0,0,0,0" underline="0" style="" bold="0"/>
+          <attribute colorOpacity="1" label="" color="#000000" field=""/>
+          <axisSymbol>
+            <symbol frame_rate="10" type="line" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+              <layer id="{95d06a23-1500-4f74-bd87-9c6588e1fc0e}" locked="0" enabled="1" class="SimpleLine" pass="0">
+                <Option type="Map">
+                  <Option type="QString" value="0" name="align_dash_pattern"/>
+                  <Option type="QString" value="square" name="capstyle"/>
+                  <Option type="QString" value="5;2" name="customdash"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="customdash_unit"/>
+                  <Option type="QString" value="0" name="dash_pattern_offset"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
+                  <Option type="QString" value="0" name="draw_inside_polygon"/>
+                  <Option type="QString" value="bevel" name="joinstyle"/>
+                  <Option type="QString" value="35,35,35,255" name="line_color"/>
+                  <Option type="QString" value="solid" name="line_style"/>
+                  <Option type="QString" value="0.26" name="line_width"/>
+                  <Option type="QString" value="MM" name="line_width_unit"/>
+                  <Option type="QString" value="0" name="offset"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="offset_unit"/>
+                  <Option type="QString" value="0" name="ring_filter"/>
+                  <Option type="QString" value="0" name="trim_distance_end"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="trim_distance_end_unit"/>
+                  <Option type="QString" value="0" name="trim_distance_start"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="trim_distance_start_unit"/>
+                  <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
+                  <Option type="QString" value="0" name="use_custom_dash"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+                </Option>
+                <data_defined_properties>
+                  <Option type="Map">
+                    <Option type="QString" value="" name="name"/>
+                    <Option name="properties"/>
+                    <Option type="QString" value="collection" name="type"/>
+                  </Option>
+                </data_defined_properties>
+              </layer>
+            </symbol>
+          </axisSymbol>
+        </DiagramCategory>
+      </SingleCategoryDiagramRenderer>
+      <DiagramLayerSettings obstacle="0" placement="2" zIndex="0" priority="0" showAll="1" dist="0" linePlacementFlags="18">
+        <properties>
+          <Option type="Map">
+            <Option type="QString" value="" name="name"/>
+            <Option name="properties"/>
+            <Option type="QString" value="collection" name="type"/>
+          </Option>
+        </properties>
+      </DiagramLayerSettings>
+      <geometryOptions removeDuplicateNodes="0" geometryPrecision="0">
+        <activeChecks/>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend type="default-vector" showLabelLegend="0"/>
+      <referencedLayers/>
+      <fieldConfiguration>
+        <field name="qc_id" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdppum" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="namobj" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="remark" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdpbps" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="fcode" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="luaswh" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="uupp" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="srs_id" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="lcode" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="metadata" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdebps" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdepum" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdcbps" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdcpum" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdbbps" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="kdbpum" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wadmkd" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wiadkd" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wadmkc" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wiadkc" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wadmkk" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wiadkk" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wadmpr" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="wiadpr" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="tipadm" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="shape_leng" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="shape_area" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias name="" field="qc_id" index="0"/>
+        <alias name="" field="kdppum" index="1"/>
+        <alias name="" field="namobj" index="2"/>
+        <alias name="" field="remark" index="3"/>
+        <alias name="" field="kdpbps" index="4"/>
+        <alias name="" field="fcode" index="5"/>
+        <alias name="" field="luaswh" index="6"/>
+        <alias name="" field="uupp" index="7"/>
+        <alias name="" field="srs_id" index="8"/>
+        <alias name="" field="lcode" index="9"/>
+        <alias name="" field="metadata" index="10"/>
+        <alias name="" field="kdebps" index="11"/>
+        <alias name="" field="kdepum" index="12"/>
+        <alias name="" field="kdcbps" index="13"/>
+        <alias name="" field="kdcpum" index="14"/>
+        <alias name="" field="kdbbps" index="15"/>
+        <alias name="" field="kdbpum" index="16"/>
+        <alias name="" field="wadmkd" index="17"/>
+        <alias name="" field="wiadkd" index="18"/>
+        <alias name="" field="wadmkc" index="19"/>
+        <alias name="" field="wiadkc" index="20"/>
+        <alias name="" field="wadmkk" index="21"/>
+        <alias name="" field="wiadkk" index="22"/>
+        <alias name="" field="wadmpr" index="23"/>
+        <alias name="" field="wiadpr" index="24"/>
+        <alias name="" field="tipadm" index="25"/>
+        <alias name="" field="shape_leng" index="26"/>
+        <alias name="" field="shape_area" index="27"/>
+      </aliases>
+      <splitPolicies>
+        <policy field="qc_id" policy="Duplicate"/>
+        <policy field="kdppum" policy="Duplicate"/>
+        <policy field="namobj" policy="Duplicate"/>
+        <policy field="remark" policy="Duplicate"/>
+        <policy field="kdpbps" policy="Duplicate"/>
+        <policy field="fcode" policy="Duplicate"/>
+        <policy field="luaswh" policy="Duplicate"/>
+        <policy field="uupp" policy="Duplicate"/>
+        <policy field="srs_id" policy="Duplicate"/>
+        <policy field="lcode" policy="Duplicate"/>
+        <policy field="metadata" policy="Duplicate"/>
+        <policy field="kdebps" policy="Duplicate"/>
+        <policy field="kdepum" policy="Duplicate"/>
+        <policy field="kdcbps" policy="Duplicate"/>
+        <policy field="kdcpum" policy="Duplicate"/>
+        <policy field="kdbbps" policy="Duplicate"/>
+        <policy field="kdbpum" policy="Duplicate"/>
+        <policy field="wadmkd" policy="Duplicate"/>
+        <policy field="wiadkd" policy="Duplicate"/>
+        <policy field="wadmkc" policy="Duplicate"/>
+        <policy field="wiadkc" policy="Duplicate"/>
+        <policy field="wadmkk" policy="Duplicate"/>
+        <policy field="wiadkk" policy="Duplicate"/>
+        <policy field="wadmpr" policy="Duplicate"/>
+        <policy field="wiadpr" policy="Duplicate"/>
+        <policy field="tipadm" policy="Duplicate"/>
+        <policy field="shape_leng" policy="Duplicate"/>
+        <policy field="shape_area" policy="Duplicate"/>
+      </splitPolicies>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="qc_id"/>
+        <default applyOnUpdate="0" expression="" field="kdppum"/>
+        <default applyOnUpdate="0" expression="" field="namobj"/>
+        <default applyOnUpdate="0" expression="" field="remark"/>
+        <default applyOnUpdate="0" expression="" field="kdpbps"/>
+        <default applyOnUpdate="0" expression="" field="fcode"/>
+        <default applyOnUpdate="0" expression="" field="luaswh"/>
+        <default applyOnUpdate="0" expression="" field="uupp"/>
+        <default applyOnUpdate="0" expression="" field="srs_id"/>
+        <default applyOnUpdate="0" expression="" field="lcode"/>
+        <default applyOnUpdate="0" expression="" field="metadata"/>
+        <default applyOnUpdate="0" expression="" field="kdebps"/>
+        <default applyOnUpdate="0" expression="" field="kdepum"/>
+        <default applyOnUpdate="0" expression="" field="kdcbps"/>
+        <default applyOnUpdate="0" expression="" field="kdcpum"/>
+        <default applyOnUpdate="0" expression="" field="kdbbps"/>
+        <default applyOnUpdate="0" expression="" field="kdbpum"/>
+        <default applyOnUpdate="0" expression="" field="wadmkd"/>
+        <default applyOnUpdate="0" expression="" field="wiadkd"/>
+        <default applyOnUpdate="0" expression="" field="wadmkc"/>
+        <default applyOnUpdate="0" expression="" field="wiadkc"/>
+        <default applyOnUpdate="0" expression="" field="wadmkk"/>
+        <default applyOnUpdate="0" expression="" field="wiadkk"/>
+        <default applyOnUpdate="0" expression="" field="wadmpr"/>
+        <default applyOnUpdate="0" expression="" field="wiadpr"/>
+        <default applyOnUpdate="0" expression="" field="tipadm"/>
+        <default applyOnUpdate="0" expression="" field="shape_leng"/>
+        <default applyOnUpdate="0" expression="" field="shape_area"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="qc_id"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdppum"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="namobj"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="remark"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdpbps"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="fcode"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="luaswh"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="uupp"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="srs_id"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="lcode"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="metadata"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdebps"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdepum"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdcbps"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdcpum"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdbbps"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="kdbpum"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wadmkd"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wiadkd"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wadmkc"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wiadkc"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wadmkk"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wiadkk"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wadmpr"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="wiadpr"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="tipadm"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="shape_leng"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="shape_area"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="qc_id" desc=""/>
+        <constraint exp="" field="kdppum" desc=""/>
+        <constraint exp="" field="namobj" desc=""/>
+        <constraint exp="" field="remark" desc=""/>
+        <constraint exp="" field="kdpbps" desc=""/>
+        <constraint exp="" field="fcode" desc=""/>
+        <constraint exp="" field="luaswh" desc=""/>
+        <constraint exp="" field="uupp" desc=""/>
+        <constraint exp="" field="srs_id" desc=""/>
+        <constraint exp="" field="lcode" desc=""/>
+        <constraint exp="" field="metadata" desc=""/>
+        <constraint exp="" field="kdebps" desc=""/>
+        <constraint exp="" field="kdepum" desc=""/>
+        <constraint exp="" field="kdcbps" desc=""/>
+        <constraint exp="" field="kdcpum" desc=""/>
+        <constraint exp="" field="kdbbps" desc=""/>
+        <constraint exp="" field="kdbpum" desc=""/>
+        <constraint exp="" field="wadmkd" desc=""/>
+        <constraint exp="" field="wiadkd" desc=""/>
+        <constraint exp="" field="wadmkc" desc=""/>
+        <constraint exp="" field="wiadkc" desc=""/>
+        <constraint exp="" field="wadmkk" desc=""/>
+        <constraint exp="" field="wiadkk" desc=""/>
+        <constraint exp="" field="wadmpr" desc=""/>
+        <constraint exp="" field="wiadpr" desc=""/>
+        <constraint exp="" field="tipadm" desc=""/>
+        <constraint exp="" field="shape_leng" desc=""/>
+        <constraint exp="" field="shape_area" desc=""/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions>
+        <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
+      </attributeactions>
+      <attributetableconfig sortOrder="0" sortExpression="" actionWidgetStyle="dropDown">
+        <columns>
+          <column type="field" name="KDPPUM" hidden="0" width="-1"/>
+          <column type="field" name="NAMOBJ" hidden="0" width="-1"/>
+          <column type="field" name="REMARK" hidden="0" width="-1"/>
+          <column type="field" name="KDPBPS" hidden="0" width="-1"/>
+          <column type="field" name="FCODE" hidden="0" width="-1"/>
+          <column type="field" name="LUASWH" hidden="0" width="-1"/>
+          <column type="field" name="UUPP" hidden="0" width="-1"/>
+          <column type="field" name="SRS_ID" hidden="0" width="-1"/>
+          <column type="field" name="LCODE" hidden="0" width="-1"/>
+          <column type="field" name="METADATA" hidden="0" width="-1"/>
+          <column type="field" name="KDEBPS" hidden="0" width="-1"/>
+          <column type="field" name="KDEPUM" hidden="0" width="-1"/>
+          <column type="field" name="KDCBPS" hidden="0" width="-1"/>
+          <column type="field" name="KDCPUM" hidden="0" width="-1"/>
+          <column type="field" name="KDBBPS" hidden="0" width="-1"/>
+          <column type="field" name="KDBPUM" hidden="0" width="-1"/>
+          <column type="field" name="WADMKD" hidden="0" width="-1"/>
+          <column type="field" name="WIADKD" hidden="0" width="-1"/>
+          <column type="field" name="WADMKC" hidden="0" width="-1"/>
+          <column type="field" name="WIADKC" hidden="0" width="-1"/>
+          <column type="field" name="WADMKK" hidden="0" width="-1"/>
+          <column type="field" name="WIADKK" hidden="0" width="-1"/>
+          <column type="field" name="WADMPR" hidden="0" width="-1"/>
+          <column type="field" name="WIADPR" hidden="0" width="-1"/>
+          <column type="field" name="TIPADM" hidden="0" width="-1"/>
+          <column type="field" name="SHAPE_Leng" hidden="0" width="-1"/>
+          <column type="field" name="SHAPE_Area" hidden="0" width="-1"/>
+          <column type="actions" hidden="1" width="-1"/>
+        </columns>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[# -*- coding: utf-8 -*-
+"""
+QGIS forms can have a Python function that is called when the form is
+opened.
+
+Use this function to add extra logic to your forms.
+
+Enter the name of the function in the "Python Init function"
+field.
+An example follows:
+"""
+from qgis.PyQt.QtWidgets import QWidget
+
+def my_form_open(dialog, layer, feature):
+    geom = feature.geometry()
+    control = dialog.findChild(QWidget, "MyLineEdit")
+]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable>
+        <field name="FCODE" editable="1"/>
+        <field name="KDBBPS" editable="1"/>
+        <field name="KDBPUM" editable="1"/>
+        <field name="KDCBPS" editable="1"/>
+        <field name="KDCPUM" editable="1"/>
+        <field name="KDEBPS" editable="1"/>
+        <field name="KDEPUM" editable="1"/>
+        <field name="KDPBPS" editable="1"/>
+        <field name="KDPPUM" editable="1"/>
+        <field name="LCODE" editable="1"/>
+        <field name="LUASWH" editable="1"/>
+        <field name="METADATA" editable="1"/>
+        <field name="NAMOBJ" editable="1"/>
+        <field name="REMARK" editable="1"/>
+        <field name="SHAPE_Area" editable="1"/>
+        <field name="SHAPE_Leng" editable="1"/>
+        <field name="SRS_ID" editable="1"/>
+        <field name="TIPADM" editable="1"/>
+        <field name="UUPP" editable="1"/>
+        <field name="WADMKC" editable="1"/>
+        <field name="WADMKD" editable="1"/>
+        <field name="WADMKK" editable="1"/>
+        <field name="WADMPR" editable="1"/>
+        <field name="WIADKC" editable="1"/>
+        <field name="WIADKD" editable="1"/>
+        <field name="WIADKK" editable="1"/>
+        <field name="WIADPR" editable="1"/>
+      </editable>
+      <labelOnTop>
+        <field name="FCODE" labelOnTop="0"/>
+        <field name="KDBBPS" labelOnTop="0"/>
+        <field name="KDBPUM" labelOnTop="0"/>
+        <field name="KDCBPS" labelOnTop="0"/>
+        <field name="KDCPUM" labelOnTop="0"/>
+        <field name="KDEBPS" labelOnTop="0"/>
+        <field name="KDEPUM" labelOnTop="0"/>
+        <field name="KDPBPS" labelOnTop="0"/>
+        <field name="KDPPUM" labelOnTop="0"/>
+        <field name="LCODE" labelOnTop="0"/>
+        <field name="LUASWH" labelOnTop="0"/>
+        <field name="METADATA" labelOnTop="0"/>
+        <field name="NAMOBJ" labelOnTop="0"/>
+        <field name="REMARK" labelOnTop="0"/>
+        <field name="SHAPE_Area" labelOnTop="0"/>
+        <field name="SHAPE_Leng" labelOnTop="0"/>
+        <field name="SRS_ID" labelOnTop="0"/>
+        <field name="TIPADM" labelOnTop="0"/>
+        <field name="UUPP" labelOnTop="0"/>
+        <field name="WADMKC" labelOnTop="0"/>
+        <field name="WADMKD" labelOnTop="0"/>
+        <field name="WADMKK" labelOnTop="0"/>
+        <field name="WADMPR" labelOnTop="0"/>
+        <field name="WIADKC" labelOnTop="0"/>
+        <field name="WIADKD" labelOnTop="0"/>
+        <field name="WIADKK" labelOnTop="0"/>
+        <field name="WIADPR" labelOnTop="0"/>
+      </labelOnTop>
+      <reuseLastValue>
+        <field name="FCODE" reuseLastValue="0"/>
+        <field name="KDBBPS" reuseLastValue="0"/>
+        <field name="KDBPUM" reuseLastValue="0"/>
+        <field name="KDCBPS" reuseLastValue="0"/>
+        <field name="KDCPUM" reuseLastValue="0"/>
+        <field name="KDEBPS" reuseLastValue="0"/>
+        <field name="KDEPUM" reuseLastValue="0"/>
+        <field name="KDPBPS" reuseLastValue="0"/>
+        <field name="KDPPUM" reuseLastValue="0"/>
+        <field name="LCODE" reuseLastValue="0"/>
+        <field name="LUASWH" reuseLastValue="0"/>
+        <field name="METADATA" reuseLastValue="0"/>
+        <field name="NAMOBJ" reuseLastValue="0"/>
+        <field name="REMARK" reuseLastValue="0"/>
+        <field name="SHAPE_Area" reuseLastValue="0"/>
+        <field name="SHAPE_Leng" reuseLastValue="0"/>
+        <field name="SRS_ID" reuseLastValue="0"/>
+        <field name="TIPADM" reuseLastValue="0"/>
+        <field name="UUPP" reuseLastValue="0"/>
+        <field name="WADMKC" reuseLastValue="0"/>
+        <field name="WADMKD" reuseLastValue="0"/>
+        <field name="WADMKK" reuseLastValue="0"/>
+        <field name="WADMPR" reuseLastValue="0"/>
+        <field name="WIADKC" reuseLastValue="0"/>
+        <field name="WIADKD" reuseLastValue="0"/>
+        <field name="WIADKK" reuseLastValue="0"/>
+        <field name="WIADPR" reuseLastValue="0"/>
+      </reuseLastValue>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression>"KDPPUM"</previewExpression>
+      <mapTip enabled="1"></mapTip>
+    </maplayer>
+    <maplayer autoRefreshMode="Disabled" legendPlaceholderImage="" readOnly="0" maxScale="0" autoRefreshTime="0" simplifyMaxScale="1" type="vector" simplifyDrawingHints="0" refreshOnNotifyEnabled="0" geometry="Point" symbologyReferenceScale="-1" minScale="100000000" wkbType="MultiPointZ" styleCategories="AllStyleCategories" hasScaleBasedVisibilityFlag="0" simplifyDrawingTol="1" labelsEnabled="0" refreshOnNotifyMessage="" simplifyAlgorithm="0" simplifyLocal="1">
+      <extent>
+        <xmin>106.6313676330000817</xmin>
+        <ymin>-6.23039798199994266</ymin>
+        <xmax>106.70428359800007456</xmax>
+        <ymax>-6.12815787999994566</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>106.6313676330000817</xmin>
+        <ymin>-6.23039798199994266</ymin>
+        <xmax>106.70428359800007456</xmax>
+        <ymax>-6.12815787999994566</ymax>
+      </wgs84extent>
+      <id>Rumah_Sakit_62f826f4_9d72_432d_b793_edbae2eaeb96</id>
+      <datasource>dbname='iamovg_plifce' host=db.qgiscloud.com port=5432 user='iamovg_plifce' password='a3e7e7c5' key='qc_id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table="public"."rumah_sakit" (wkb_geometry)</datasource>
+      <keywordList>
+        <value></value>
+      </keywordList>
+      <layername>Rumah Sakit</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+          <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+          <srsid>3452</srsid>
+          <srid>4326</srid>
+          <authid>EPSG:4326</authid>
+          <description>WGS 84</description>
+          <projectionacronym>longlat</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>true</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title></title>
+        <abstract></abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+            <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+            <srsid>3452</srsid>
+            <srid>4326</srid>
+            <authid>EPSG:4326</authid>
+            <description>WGS 84</description>
+            <projectionacronym>longlat</projectionacronym>
+            <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+            <geographicflag>true</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider encoding="">postgres</provider>
+      <vectorjoins/>
+      <layerDependencies/>
+      <dataDependencies/>
+      <expressionfields/>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <auxiliaryLayer/>
+      <metadataUrls/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal startField="" endExpression="" durationField="LUAS" durationUnit="min" accumulate="0" endField="" enabled="0" startExpression="" fixedDuration="0" mode="0" limitMode="0">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation binding="Centroid" type="IndividualFeatures" zscale="1" respectLayerSymbol="1" extrusionEnabled="0" symbology="Line" clamping="Relative" showMarkerSymbolInSurfacePlots="0" zoffset="0" extrusion="0">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" value="" name="name"/>
+            <Option name="properties"/>
+            <Option type="QString" value="collection" name="type"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol frame_rate="10" type="line" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{3d2cb448-319f-4748-9270-2c0109fc46e6}" locked="0" enabled="1" class="SimpleLine" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="align_dash_pattern"/>
+                <Option type="QString" value="square" name="capstyle"/>
+                <Option type="QString" value="5;2" name="customdash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
+                <Option type="QString" value="MM" name="customdash_unit"/>
+                <Option type="QString" value="0" name="dash_pattern_offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
+                <Option type="QString" value="0" name="draw_inside_polygon"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="196,60,57,255" name="line_color"/>
+                <Option type="QString" value="solid" name="line_style"/>
+                <Option type="QString" value="0.6" name="line_width"/>
+                <Option type="QString" value="MM" name="line_width_unit"/>
+                <Option type="QString" value="0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="0" name="ring_filter"/>
+                <Option type="QString" value="0" name="trim_distance_end"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_end_unit"/>
+                <Option type="QString" value="0" name="trim_distance_start"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_start_unit"/>
+                <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
+                <Option type="QString" value="0" name="use_custom_dash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol frame_rate="10" type="fill" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{e4044dd0-5ecf-4b2f-a867-b5fb50253b16}" locked="0" enabled="1" class="SimpleFill" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale"/>
+                <Option type="QString" value="196,60,57,255" name="color"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="140,43,41,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0.2" name="outline_width"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="solid" name="style"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+        <profileMarkerSymbol>
+          <symbol frame_rate="10" type="marker" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{a45ebdcf-b284-484f-88bc-0b6b7e4b362f}" locked="0" enabled="1" class="SimpleMarker" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="angle"/>
+                <Option type="QString" value="square" name="cap_style"/>
+                <Option type="QString" value="196,60,57,255" name="color"/>
+                <Option type="QString" value="1" name="horizontal_anchor_point"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="diamond" name="name"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="140,43,41,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0.2" name="outline_width"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="diameter" name="scale_method"/>
+                <Option type="QString" value="3" name="size"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="size_map_unit_scale"/>
+                <Option type="QString" value="MM" name="size_unit"/>
+                <Option type="QString" value="1" name="vertical_anchor_point"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileMarkerSymbol>
+      </elevation>
+      <renderer-v2 type="singleSymbol" referencescale="-1" forceraster="0" enableorderby="0" symbollevels="0">
+        <symbols>
+          <symbol frame_rate="10" type="marker" name="0" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="0.597">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{c14349c7-db40-4623-b28e-85124a7f2172}" locked="0" enabled="1" class="SvgMarker" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="angle"/>
+                <Option type="QString" value="255,14,1,255" name="color"/>
+                <Option type="QString" value="0" name="fixedAspectRatio"/>
+                <Option type="QString" value="2" name="horizontal_anchor_point"/>
+                <Option type="QString" value="health/health_pharmacy.svg" name="name"/>
+                <Option type="QString" value="0.00000000000000006,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="35,35,35,255" name="outline_color"/>
+                <Option type="QString" value="0" name="outline_width"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option name="parameters"/>
+                <Option type="QString" value="diameter" name="scale_method"/>
+                <Option type="QString" value="4" name="size"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="size_map_unit_scale"/>
+                <Option type="QString" value="MM" name="size_unit"/>
+                <Option type="QString" value="1" name="vertical_anchor_point"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </symbols>
+        <rotation/>
+        <sizescale/>
+      </renderer-v2>
+      <selection mode="Default">
+        <selectionColor invalid="1"/>
+        <selectionSymbol>
+          <symbol frame_rate="10" type="marker" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{460cf08a-5870-4286-ac10-bb296aa5eb80}" locked="0" enabled="1" class="SimpleMarker" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="angle"/>
+                <Option type="QString" value="square" name="cap_style"/>
+                <Option type="QString" value="255,0,0,255" name="color"/>
+                <Option type="QString" value="1" name="horizontal_anchor_point"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="circle" name="name"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="35,35,35,255" name="outline_color"/>
+                <Option type="QString" value="solid" name="outline_style"/>
+                <Option type="QString" value="0" name="outline_width"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="diameter" name="scale_method"/>
+                <Option type="QString" value="2" name="size"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="size_map_unit_scale"/>
+                <Option type="QString" value="MM" name="size_unit"/>
+                <Option type="QString" value="1" name="vertical_anchor_point"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </selectionSymbol>
+      </selection>
+      <customproperties>
+        <Option type="Map">
+          <Option type="List" name="dualview/previewExpressions">
+            <Option type="QString" value="&quot;NAMOBJ&quot;"/>
+          </Option>
+          <Option type="int" value="0" name="embeddedWidgets/count"/>
+          <Option type="bool" value="true" name="qgis2web/Interactive"/>
+          <Option type="bool" value="true" name="qgis2web/Visible"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/FCODE"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/FSKADD"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/LCODE"/>
+          <Option type="QString" value="inline label - always visible" name="qgis2web/popup/LUAS"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/METADATA"/>
+          <Option type="QString" value="inline label - always visible" name="qgis2web/popup/NAMOBJ"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/REMARK"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/SRS_ID"/>
+          <Option type="QString" value="no label" name="qgis2web/popup/TIPSHT"/>
+          <Option type="invalid" name="variableNames"/>
+          <Option type="invalid" name="variableValues"/>
+        </Option>
+      </customproperties>
+      <blendMode>0</blendMode>
+      <featureBlendMode>0</featureBlendMode>
+      <layerOpacity>1</layerOpacity>
+      <SingleCategoryDiagramRenderer diagramType="Histogram" attributeLegend="1">
+        <DiagramCategory penAlpha="255" sizeScale="3x:0,0,0,0,0,0" diagramOrientation="Up" width="15" scaleBasedVisibility="0" minScaleDenominator="0" rotationOffset="270" showAxis="1" penColor="#000000" barWidth="5" direction="0" spacingUnit="MM" opacity="1" scaleDependency="Area" minimumSize="0" sizeType="MM" backgroundAlpha="255" spacingUnitScale="3x:0,0,0,0,0,0" spacing="5" penWidth="0" lineSizeScale="3x:0,0,0,0,0,0" height="15" labelPlacementMethod="XHeight" lineSizeType="MM" backgroundColor="#ffffff" maxScaleDenominator="1e+08" enabled="0">
+          <fontProperties italic="0" strikethrough="0" description="MS Shell Dlg 2,7.9,-1,5,50,0,0,0,0,0" underline="0" style="" bold="0"/>
+          <attribute colorOpacity="1" label="" color="#000000" field=""/>
+          <axisSymbol>
+            <symbol frame_rate="10" type="line" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+              <layer id="{4b433b6b-a874-41cb-a22c-0ec22cd0c8ab}" locked="0" enabled="1" class="SimpleLine" pass="0">
+                <Option type="Map">
+                  <Option type="QString" value="0" name="align_dash_pattern"/>
+                  <Option type="QString" value="square" name="capstyle"/>
+                  <Option type="QString" value="5;2" name="customdash"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="customdash_unit"/>
+                  <Option type="QString" value="0" name="dash_pattern_offset"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
+                  <Option type="QString" value="0" name="draw_inside_polygon"/>
+                  <Option type="QString" value="bevel" name="joinstyle"/>
+                  <Option type="QString" value="35,35,35,255" name="line_color"/>
+                  <Option type="QString" value="solid" name="line_style"/>
+                  <Option type="QString" value="0.26" name="line_width"/>
+                  <Option type="QString" value="MM" name="line_width_unit"/>
+                  <Option type="QString" value="0" name="offset"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="offset_unit"/>
+                  <Option type="QString" value="0" name="ring_filter"/>
+                  <Option type="QString" value="0" name="trim_distance_end"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="trim_distance_end_unit"/>
+                  <Option type="QString" value="0" name="trim_distance_start"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
+                  <Option type="QString" value="MM" name="trim_distance_start_unit"/>
+                  <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
+                  <Option type="QString" value="0" name="use_custom_dash"/>
+                  <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+                </Option>
+                <data_defined_properties>
+                  <Option type="Map">
+                    <Option type="QString" value="" name="name"/>
+                    <Option name="properties"/>
+                    <Option type="QString" value="collection" name="type"/>
+                  </Option>
+                </data_defined_properties>
+              </layer>
+            </symbol>
+          </axisSymbol>
+        </DiagramCategory>
+      </SingleCategoryDiagramRenderer>
+      <DiagramLayerSettings obstacle="0" placement="0" zIndex="0" priority="0" showAll="1" dist="0" linePlacementFlags="18">
+        <properties>
+          <Option type="Map">
+            <Option type="QString" value="" name="name"/>
+            <Option name="properties"/>
+            <Option type="QString" value="collection" name="type"/>
+          </Option>
+        </properties>
+      </DiagramLayerSettings>
+      <geometryOptions removeDuplicateNodes="0" geometryPrecision="0">
+        <activeChecks/>
+        <checkConfiguration/>
+      </geometryOptions>
+      <legend type="default-vector" showLabelLegend="0"/>
+      <referencedLayers/>
+      <fieldConfiguration>
+        <field name="qc_id" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="namobj" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="luas" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="remark" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="tipsht" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="fcode" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="srs_id" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="lcode" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="metadata" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+        <field name="fskadd" configurationFlags="NoFlag">
+          <editWidget type="">
+            <config>
+              <Option/>
+            </config>
+          </editWidget>
+        </field>
+      </fieldConfiguration>
+      <aliases>
+        <alias name="" field="qc_id" index="0"/>
+        <alias name="" field="namobj" index="1"/>
+        <alias name="" field="luas" index="2"/>
+        <alias name="" field="remark" index="3"/>
+        <alias name="" field="tipsht" index="4"/>
+        <alias name="" field="fcode" index="5"/>
+        <alias name="" field="srs_id" index="6"/>
+        <alias name="" field="lcode" index="7"/>
+        <alias name="" field="metadata" index="8"/>
+        <alias name="" field="fskadd" index="9"/>
+      </aliases>
+      <splitPolicies>
+        <policy field="qc_id" policy="Duplicate"/>
+        <policy field="namobj" policy="Duplicate"/>
+        <policy field="luas" policy="Duplicate"/>
+        <policy field="remark" policy="Duplicate"/>
+        <policy field="tipsht" policy="Duplicate"/>
+        <policy field="fcode" policy="Duplicate"/>
+        <policy field="srs_id" policy="Duplicate"/>
+        <policy field="lcode" policy="Duplicate"/>
+        <policy field="metadata" policy="Duplicate"/>
+        <policy field="fskadd" policy="Duplicate"/>
+      </splitPolicies>
+      <defaults>
+        <default applyOnUpdate="0" expression="" field="qc_id"/>
+        <default applyOnUpdate="0" expression="" field="namobj"/>
+        <default applyOnUpdate="0" expression="" field="luas"/>
+        <default applyOnUpdate="0" expression="" field="remark"/>
+        <default applyOnUpdate="0" expression="" field="tipsht"/>
+        <default applyOnUpdate="0" expression="" field="fcode"/>
+        <default applyOnUpdate="0" expression="" field="srs_id"/>
+        <default applyOnUpdate="0" expression="" field="lcode"/>
+        <default applyOnUpdate="0" expression="" field="metadata"/>
+        <default applyOnUpdate="0" expression="" field="fskadd"/>
+      </defaults>
+      <constraints>
+        <constraint constraints="3" exp_strength="0" unique_strength="1" notnull_strength="1" field="qc_id"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="namobj"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="luas"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="remark"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="tipsht"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="fcode"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="srs_id"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="lcode"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="metadata"/>
+        <constraint constraints="0" exp_strength="0" unique_strength="0" notnull_strength="0" field="fskadd"/>
+      </constraints>
+      <constraintExpressions>
+        <constraint exp="" field="qc_id" desc=""/>
+        <constraint exp="" field="namobj" desc=""/>
+        <constraint exp="" field="luas" desc=""/>
+        <constraint exp="" field="remark" desc=""/>
+        <constraint exp="" field="tipsht" desc=""/>
+        <constraint exp="" field="fcode" desc=""/>
+        <constraint exp="" field="srs_id" desc=""/>
+        <constraint exp="" field="lcode" desc=""/>
+        <constraint exp="" field="metadata" desc=""/>
+        <constraint exp="" field="fskadd" desc=""/>
+      </constraintExpressions>
+      <expressionfields/>
+      <attributeactions>
+        <defaultAction key="Canvas" value="{00000000-0000-0000-0000-000000000000}"/>
+      </attributeactions>
+      <attributetableconfig sortOrder="0" sortExpression="" actionWidgetStyle="dropDown">
+        <columns>
+          <column type="field" name="NAMOBJ" hidden="0" width="-1"/>
+          <column type="field" name="LUAS" hidden="0" width="-1"/>
+          <column type="field" name="REMARK" hidden="0" width="-1"/>
+          <column type="field" name="TIPSHT" hidden="0" width="-1"/>
+          <column type="field" name="FCODE" hidden="0" width="-1"/>
+          <column type="field" name="SRS_ID" hidden="0" width="-1"/>
+          <column type="field" name="LCODE" hidden="0" width="-1"/>
+          <column type="field" name="METADATA" hidden="0" width="-1"/>
+          <column type="field" name="FSKADD" hidden="0" width="-1"/>
+          <column type="actions" hidden="1" width="-1"/>
+        </columns>
+      </attributetableconfig>
+      <conditionalstyles>
+        <rowstyles/>
+        <fieldstyles/>
+      </conditionalstyles>
+      <storedexpressions/>
+      <editform tolerant="1"></editform>
+      <editforminit/>
+      <editforminitcodesource>0</editforminitcodesource>
+      <editforminitfilepath></editforminitfilepath>
+      <editforminitcode><![CDATA[# -*- coding: utf-8 -*-
+"""
+QGIS forms can have a Python function that is called when the form is
+opened.
+
+Use this function to add extra logic to your forms.
+
+Enter the name of the function in the "Python Init function"
+field.
+An example follows:
+"""
+from qgis.PyQt.QtWidgets import QWidget
+
+def my_form_open(dialog, layer, feature):
+    geom = feature.geometry()
+    control = dialog.findChild(QWidget, "MyLineEdit")
+]]></editforminitcode>
+      <featformsuppress>0</featformsuppress>
+      <editorlayout>generatedlayout</editorlayout>
+      <editable>
+        <field name="FCODE" editable="1"/>
+        <field name="FSKADD" editable="1"/>
+        <field name="LCODE" editable="1"/>
+        <field name="LUAS" editable="1"/>
+        <field name="METADATA" editable="1"/>
+        <field name="NAMOBJ" editable="1"/>
+        <field name="REMARK" editable="1"/>
+        <field name="SRS_ID" editable="1"/>
+        <field name="TIPSHT" editable="1"/>
+      </editable>
+      <labelOnTop>
+        <field name="FCODE" labelOnTop="0"/>
+        <field name="FSKADD" labelOnTop="0"/>
+        <field name="LCODE" labelOnTop="0"/>
+        <field name="LUAS" labelOnTop="0"/>
+        <field name="METADATA" labelOnTop="0"/>
+        <field name="NAMOBJ" labelOnTop="0"/>
+        <field name="REMARK" labelOnTop="0"/>
+        <field name="SRS_ID" labelOnTop="0"/>
+        <field name="TIPSHT" labelOnTop="0"/>
+      </labelOnTop>
+      <reuseLastValue>
+        <field name="FCODE" reuseLastValue="0"/>
+        <field name="FSKADD" reuseLastValue="0"/>
+        <field name="LCODE" reuseLastValue="0"/>
+        <field name="LUAS" reuseLastValue="0"/>
+        <field name="METADATA" reuseLastValue="0"/>
+        <field name="NAMOBJ" reuseLastValue="0"/>
+        <field name="REMARK" reuseLastValue="0"/>
+        <field name="SRS_ID" reuseLastValue="0"/>
+        <field name="TIPSHT" reuseLastValue="0"/>
+      </reuseLastValue>
+      <dataDefinedFieldProperties/>
+      <widgets/>
+      <previewExpression>"NAMOBJ"</previewExpression>
+      <mapTip enabled="1"></mapTip>
+    </maplayer>
+    <maplayer autoRefreshMode="Disabled" refreshOnNotifyMessage="" type="raster" hasScaleBasedVisibilityFlag="0" maxScale="0" minScale="1e+08" refreshOnNotifyEnabled="0" styleCategories="AllStyleCategories" autoRefreshTime="0" legendPlaceholderImage="">
+      <extent>
+        <xmin>-20037508.34278924390673637</xmin>
+        <ymin>-20037508.34278924763202667</ymin>
+        <xmax>20037508.34278924390673637</xmax>
+        <ymax>20037508.34278924763202667</ymax>
+      </extent>
+      <wgs84extent>
+        <xmin>-180</xmin>
+        <ymin>-85.05112877980660357</ymin>
+        <xmax>179.99999999999997158</xmax>
+        <ymax>85.05112877980660357</ymax>
+      </wgs84extent>
+      <id>Satellite_7f0e8c7b_c4dd_4934_b7bf_a611505755c5</id>
+      <datasource>type=xyz&amp;url=https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}</datasource>
+      <keywordList>
+        <value></value>
+      </keywordList>
+      <layername>Satellite</layername>
+      <srs>
+        <spatialrefsys nativeFormat="Wkt">
+          <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+          <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+          <srsid>3857</srsid>
+          <srid>3857</srid>
+          <authid>EPSG:3857</authid>
+          <description>WGS 84 / Pseudo-Mercator</description>
+          <projectionacronym>merc</projectionacronym>
+          <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+          <geographicflag>false</geographicflag>
+        </spatialrefsys>
+      </srs>
+      <resourceMetadata>
+        <identifier></identifier>
+        <parentidentifier></parentidentifier>
+        <language></language>
+        <type>dataset</type>
+        <title></title>
+        <abstract></abstract>
+        <links/>
+        <dates/>
+        <fees></fees>
+        <encoding></encoding>
+        <crs>
+          <spatialrefsys nativeFormat="Wkt">
+            <wkt></wkt>
+            <proj4></proj4>
+            <srsid>0</srsid>
+            <srid>0</srid>
+            <authid></authid>
+            <description></description>
+            <projectionacronym></projectionacronym>
+            <ellipsoidacronym></ellipsoidacronym>
+            <geographicflag>false</geographicflag>
+          </spatialrefsys>
+        </crs>
+        <extent/>
+      </resourceMetadata>
+      <provider>wms</provider>
+      <noData>
+        <noDataList useSrcNoData="0" bandNo="1"/>
+      </noData>
+      <map-layer-style-manager current="default">
+        <map-layer-style name="default"/>
+      </map-layer-style-manager>
+      <metadataUrls/>
+      <flags>
+        <Identifiable>1</Identifiable>
+        <Removable>1</Removable>
+        <Searchable>1</Searchable>
+        <Private>0</Private>
+      </flags>
+      <temporal fetchMode="0" enabled="0" mode="0">
+        <fixedRange>
+          <start></start>
+          <end></end>
+        </fixedRange>
+      </temporal>
+      <elevation zscale="1" symbology="Line" enabled="0" zoffset="0" band="1">
+        <data-defined-properties>
+          <Option type="Map">
+            <Option type="QString" value="" name="name"/>
+            <Option name="properties"/>
+            <Option type="QString" value="collection" name="type"/>
+          </Option>
+        </data-defined-properties>
+        <profileLineSymbol>
+          <symbol frame_rate="10" type="line" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{b98eca55-d468-468b-a18e-72546aad9b12}" locked="0" enabled="1" class="SimpleLine" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="0" name="align_dash_pattern"/>
+                <Option type="QString" value="square" name="capstyle"/>
+                <Option type="QString" value="5;2" name="customdash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="customdash_map_unit_scale"/>
+                <Option type="QString" value="MM" name="customdash_unit"/>
+                <Option type="QString" value="0" name="dash_pattern_offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="dash_pattern_offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="dash_pattern_offset_unit"/>
+                <Option type="QString" value="0" name="draw_inside_polygon"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="145,82,45,255" name="line_color"/>
+                <Option type="QString" value="solid" name="line_style"/>
+                <Option type="QString" value="0.6" name="line_width"/>
+                <Option type="QString" value="MM" name="line_width_unit"/>
+                <Option type="QString" value="0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="0" name="ring_filter"/>
+                <Option type="QString" value="0" name="trim_distance_end"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_end_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_end_unit"/>
+                <Option type="QString" value="0" name="trim_distance_start"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="trim_distance_start_map_unit_scale"/>
+                <Option type="QString" value="MM" name="trim_distance_start_unit"/>
+                <Option type="QString" value="0" name="tweak_dash_pattern_on_corners"/>
+                <Option type="QString" value="0" name="use_custom_dash"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="width_map_unit_scale"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileLineSymbol>
+        <profileFillSymbol>
+          <symbol frame_rate="10" type="fill" name="" force_rhr="0" is_animated="0" clip_to_extent="1" alpha="1">
+            <data_defined_properties>
+              <Option type="Map">
+                <Option type="QString" value="" name="name"/>
+                <Option name="properties"/>
+                <Option type="QString" value="collection" name="type"/>
+              </Option>
+            </data_defined_properties>
+            <layer id="{ba20ed9a-59a2-4f2a-97b0-a8aca475bea7}" locked="0" enabled="1" class="SimpleFill" pass="0">
+              <Option type="Map">
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale"/>
+                <Option type="QString" value="145,82,45,255" name="color"/>
+                <Option type="QString" value="bevel" name="joinstyle"/>
+                <Option type="QString" value="0,0" name="offset"/>
+                <Option type="QString" value="3x:0,0,0,0,0,0" name="offset_map_unit_scale"/>
+                <Option type="QString" value="MM" name="offset_unit"/>
+                <Option type="QString" value="35,35,35,255" name="outline_color"/>
+                <Option type="QString" value="no" name="outline_style"/>
+                <Option type="QString" value="0.26" name="outline_width"/>
+                <Option type="QString" value="MM" name="outline_width_unit"/>
+                <Option type="QString" value="solid" name="style"/>
+              </Option>
+              <data_defined_properties>
+                <Option type="Map">
+                  <Option type="QString" value="" name="name"/>
+                  <Option name="properties"/>
+                  <Option type="QString" value="collection" name="type"/>
+                </Option>
+              </data_defined_properties>
+            </layer>
+          </symbol>
+        </profileFillSymbol>
+      </elevation>
+      <customproperties>
+        <Option type="Map">
+          <Option type="QString" value="Undefined" name="identify/format"/>
+        </Option>
+      </customproperties>
+      <mapTip enabled="1"></mapTip>
+      <pipe-data-defined-properties>
+        <Option type="Map">
+          <Option type="QString" value="" name="name"/>
+          <Option name="properties"/>
+          <Option type="QString" value="collection" name="type"/>
+        </Option>
+      </pipe-data-defined-properties>
+      <pipe>
+        <provider>
+          <resampling zoomedInResamplingMethod="nearestNeighbour" enabled="false" zoomedOutResamplingMethod="nearestNeighbour" maxOversampling="2"/>
+        </provider>
+        <rasterrenderer opacity="1" type="singlebandcolordata" nodataColor="" alphaBand="-1" band="1">
+          <rasterTransparency/>
+          <minMaxOrigin>
+            <limits>None</limits>
+            <extent>WholeRaster</extent>
+            <statAccuracy>Estimated</statAccuracy>
+            <cumulativeCutLower>0.02</cumulativeCutLower>
+            <cumulativeCutUpper>0.98</cumulativeCutUpper>
+            <stdDevFactor>2</stdDevFactor>
+          </minMaxOrigin>
+        </rasterrenderer>
+        <brightnesscontrast brightness="0" gamma="1" contrast="0"/>
+        <huesaturation invertColors="0" colorizeOn="0" colorizeBlue="128" colorizeStrength="100" colorizeRed="255" grayscaleMode="0" colorizeGreen="128" saturation="0"/>
+        <rasterresampler maxOversampling="2"/>
+        <resamplingStage>resamplingFilter</resamplingStage>
+      </pipe>
+      <blendMode>0</blendMode>
+    </maplayer>
+  </projectlayers>
+  <layerorder>
+    <layer id="Lines_b6923d8a_7a7d_49bd_94f3_14a97c25858d"/>
+    <layer id="Rumah_Sakit_62f826f4_9d72_432d_b793_edbae2eaeb96"/>
+    <layer id="ADMINISTRASIDESA_AR_25K_6f69f3d4_15a2_4744_b176_71fcb6316851"/>
+    <layer id="Kabupaten_d1259cd1_aa89_4f95_ac18_552b665923f3"/>
+    <layer id="Satellite_7f0e8c7b_c4dd_4934_b7bf_a611505755c5"/>
+  </layerorder>
+  <properties>
+    <Digitizing>
+      <AvoidIntersectionsMode type="int">0</AvoidIntersectionsMode>
+    </Digitizing>
+    <Gui>
+      <CanvasColorBluePart type="int">255</CanvasColorBluePart>
+      <CanvasColorGreenPart type="int">255</CanvasColorGreenPart>
+      <CanvasColorRedPart type="int">255</CanvasColorRedPart>
+      <SelectionColorAlphaPart type="int">255</SelectionColorAlphaPart>
+      <SelectionColorBluePart type="int">0</SelectionColorBluePart>
+      <SelectionColorGreenPart type="int">255</SelectionColorGreenPart>
+      <SelectionColorRedPart type="int">255</SelectionColorRedPart>
+    </Gui>
+    <Legend>
+      <filterByMap type="bool">false</filterByMap>
+    </Legend>
+    <Measure>
+      <Ellipsoid type="QString">EPSG:7030</Ellipsoid>
+    </Measure>
+    <Measurement>
+      <AreaUnits type="QString">m2</AreaUnits>
+      <DistanceUnits type="QString">meters</DistanceUnits>
+    </Measurement>
+    <PAL>
+      <CandidatesLinePerCM type="double">5</CandidatesLinePerCM>
+      <CandidatesPolygonPerCM type="double">2.5</CandidatesPolygonPerCM>
+      <DrawLabelMetrics type="bool">false</DrawLabelMetrics>
+      <DrawRectOnly type="bool">false</DrawRectOnly>
+      <DrawUnplaced type="bool">false</DrawUnplaced>
+      <PlacementEngineVersion type="int">1</PlacementEngineVersion>
+      <SearchMethod type="int">0</SearchMethod>
+      <ShowingAllLabels type="bool">false</ShowingAllLabels>
+      <ShowingCandidates type="bool">false</ShowingCandidates>
+      <ShowingPartialsLabels type="bool">true</ShowingPartialsLabels>
+      <TextFormat type="int">0</TextFormat>
+      <UnplacedColor type="QString">255,0,0,255</UnplacedColor>
+    </PAL>
+    <Paths>
+      <Absolute type="bool">false</Absolute>
+    </Paths>
+    <PositionPrecision>
+      <Automatic type="bool">true</Automatic>
+      <DecimalPlaces type="int">2</DecimalPlaces>
+    </PositionPrecision>
+    <SemiAutomaticClassificationPlugin>
+      <SCP_DownloadTable type="QString"></SCP_DownloadTable>
+      <bandSetsList type="QString">[['Yes', 0, 0, [], [], 'band number', [[], []], 'Band set 0', '', '']]</bandSetsList>
+      <bndSetNumber type="QString">-1</bndSetNumber>
+    </SemiAutomaticClassificationPlugin>
+    <SpatialRefSys>
+      <ProjectionsEnabled type="int">1</ProjectionsEnabled>
+    </SpatialRefSys>
+    <qgis2web>
+      <Abstract type="QString">None</Abstract>
+      <Addresssearch type="QString">None</Addresssearch>
+      <Exporter type="QString">folder</Exporter>
+      <Exportfolder type="QString">C:/Users/Gading Muqsithu R/Downloads/KIVD_Tugas</Exportfolder>
+      <Extent type="QString">Canvas extent</Extent>
+      <Geolocateuser type="bool">false</Geolocateuser>
+      <Highlightonhover type="bool">true</Highlightonhover>
+      <Layersearch type="QString">None</Layersearch>
+      <Layerslist type="QString">None</Layerslist>
+      <MatchprojectCRS type="bool">false</MatchprojectCRS>
+      <Maxzoomlevel type="QString">28</Maxzoomlevel>
+      <Measuretool type="QString">Metric</Measuretool>
+      <MinifyGeoJSONfiles type="bool">true</MinifyGeoJSONfiles>
+      <Minzoomlevel type="QString">1</Minzoomlevel>
+      <Precision type="QString">maintain</Precision>
+      <Restricttoextent type="bool">false</Restricttoextent>
+      <Searchlayer type="QString"></Searchlayer>
+      <Showpopupsonhover type="bool">false</Showpopupsonhover>
+      <Template type="QString">full-screen</Template>
+      <Title type="QString">None</Title>
+      <WidgetBackground type="QString">#f8f8f8</WidgetBackground>
+      <WidgetIcon type="QString">#444444</WidgetIcon>
+      <mapFormat type="QString">openlayers</mapFormat>
+    </qgis2web>
+  </properties>
+  <dataDefinedServerProperties>
+    <Option type="Map">
+      <Option type="QString" value="" name="name"/>
+      <Option name="properties"/>
+      <Option type="QString" value="collection" name="type"/>
+    </Option>
+  </dataDefinedServerProperties>
+  <visibility-presets/>
+  <transformContext/>
+  <projectMetadata>
+    <identifier></identifier>
+    <parentidentifier></parentidentifier>
+    <language></language>
+    <type></type>
+    <title></title>
+    <abstract></abstract>
+    <links/>
+    <dates>
+      <date type="Created" value="2026-10-07T14:09:27"/>
+    </dates>
+    <author>Gading Muqsithu R</author>
+    <creation>2026-10-07T14:09:27</creation>
+  </projectMetadata>
+  <Annotations/>
+  <Layouts/>
+  <mapViewDocks3D/>
+  <Bookmarks/>
+  <Sensors/>
+  <ProjectViewSettings UseProjectScales="0" rotation="0">
+    <Scales/>
+    <DefaultViewExtent xmax="12037221.31526190415024757" xmin="11902508.66680823266506195" ymin="-744197.97989717766176909" ymax="-609828.98615894874092191">
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>PROJCRS["WGS 84 / Pseudo-Mercator",BASEGEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],ID["EPSG",4326]],CONVERSION["Popular Visualisation Pseudo-Mercator",METHOD["Popular Visualisation Pseudo Mercator",ID["EPSG",1024]],PARAMETER["Latitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8801]],PARAMETER["Longitude of natural origin",0,ANGLEUNIT["degree",0.0174532925199433],ID["EPSG",8802]],PARAMETER["False easting",0,LENGTHUNIT["metre",1],ID["EPSG",8806]],PARAMETER["False northing",0,LENGTHUNIT["metre",1],ID["EPSG",8807]]],CS[Cartesian,2],AXIS["easting (X)",east,ORDER[1],LENGTHUNIT["metre",1]],AXIS["northing (Y)",north,ORDER[2],LENGTHUNIT["metre",1]],USAGE[SCOPE["Web mapping and visualisation."],AREA["World between 85.06°S and 85.06°N."],BBOX[-85.06,-180,85.06,180]],ID["EPSG",3857]]</wkt>
+        <proj4>+proj=merc +a=6378137 +b=6378137 +lat_ts=0 +lon_0=0 +x_0=0 +y_0=0 +k=1 +units=m +nadgrids=@null +wktext +no_defs</proj4>
+        <srsid>3857</srsid>
+        <srid>3857</srid>
+        <authid>EPSG:3857</authid>
+        <description>WGS 84 / Pseudo-Mercator</description>
+        <projectionacronym>merc</projectionacronym>
+        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+        <geographicflag>false</geographicflag>
+      </spatialrefsys>
+    </DefaultViewExtent>
+  </ProjectViewSettings>
+  <ProjectStyleSettings projectStyleId="attachment:///AWXEvJ_styles.db" DefaultSymbolOpacity="1" RandomizeDefaultSymbolColor="1">
+    <databases/>
+  </ProjectStyleSettings>
+  <ProjectTimeSettings cumulativeTemporalRange="0" timeStep="1" frameRate="1" timeStepUnit="h"/>
+  <ElevationProperties>
+    <terrainProvider type="flat">
+      <TerrainProvider offset="0" scale="1"/>
+    </terrainProvider>
+  </ElevationProperties>
+  <ProjectDisplaySettings CoordinateAxisOrder="Default" CoordinateType="MapCrs">
+    <BearingFormat id="bearing">
+      <Option type="Map">
+        <Option type="invalid" name="decimal_separator"/>
+        <Option type="int" value="6" name="decimals"/>
+        <Option type="int" value="0" name="direction_format"/>
+        <Option type="int" value="0" name="rounding_type"/>
+        <Option type="bool" value="false" name="show_plus"/>
+        <Option type="bool" value="true" name="show_thousand_separator"/>
+        <Option type="bool" value="false" name="show_trailing_zeros"/>
+        <Option type="invalid" name="thousand_separator"/>
+      </Option>
+    </BearingFormat>
+    <GeographicCoordinateFormat id="geographiccoordinate">
+      <Option type="Map">
+        <Option type="QString" value="DecimalDegrees" name="angle_format"/>
+        <Option type="invalid" name="decimal_separator"/>
+        <Option type="int" value="6" name="decimals"/>
+        <Option type="int" value="0" name="rounding_type"/>
+        <Option type="bool" value="false" name="show_leading_degree_zeros"/>
+        <Option type="bool" value="false" name="show_leading_zeros"/>
+        <Option type="bool" value="false" name="show_plus"/>
+        <Option type="bool" value="false" name="show_suffix"/>
+        <Option type="bool" value="true" name="show_thousand_separator"/>
+        <Option type="bool" value="false" name="show_trailing_zeros"/>
+        <Option type="invalid" name="thousand_separator"/>
+      </Option>
+    </GeographicCoordinateFormat>
+    <CoordinateCustomCrs>
+      <spatialrefsys nativeFormat="Wkt">
+        <wkt>GEOGCRS["WGS 84",ENSEMBLE["World Geodetic System 1984 ensemble",MEMBER["World Geodetic System 1984 (Transit)"],MEMBER["World Geodetic System 1984 (G730)"],MEMBER["World Geodetic System 1984 (G873)"],MEMBER["World Geodetic System 1984 (G1150)"],MEMBER["World Geodetic System 1984 (G1674)"],MEMBER["World Geodetic System 1984 (G1762)"],MEMBER["World Geodetic System 1984 (G2139)"],MEMBER["World Geodetic System 1984 (G2296)"],ELLIPSOID["WGS 84",6378137,298.257223563,LENGTHUNIT["metre",1]],ENSEMBLEACCURACY[2.0]],PRIMEM["Greenwich",0,ANGLEUNIT["degree",0.0174532925199433]],CS[ellipsoidal,2],AXIS["geodetic latitude (Lat)",north,ORDER[1],ANGLEUNIT["degree",0.0174532925199433]],AXIS["geodetic longitude (Lon)",east,ORDER[2],ANGLEUNIT["degree",0.0174532925199433]],USAGE[SCOPE["Horizontal component of 3D system."],AREA["World."],BBOX[-90,-180,90,180]],ID["EPSG",4326]]</wkt>
+        <proj4>+proj=longlat +datum=WGS84 +no_defs</proj4>
+        <srsid>3452</srsid>
+        <srid>4326</srid>
+        <authid>EPSG:4326</authid>
+        <description>WGS 84</description>
+        <projectionacronym>longlat</projectionacronym>
+        <ellipsoidacronym>EPSG:7030</ellipsoidacronym>
+        <geographicflag>true</geographicflag>
+      </spatialrefsys>
+    </CoordinateCustomCrs>
+  </ProjectDisplaySettings>
+  <ProjectGpsSettings autoAddTrackVertices="0" destinationLayerProvider="postgres" destinationLayerName="ADMINISTRASIDESA_AR_25K" destinationFollowsActiveLayer="1" destinationLayerSource="dbname='iamovg_plifce' host=db.qgiscloud.com port=5432 user='iamovg_plifce' key='qc_id' estimatedmetadata=true checkPrimaryKeyUnicity='1' table=&quot;public&quot;.&quot;administrasidesa_ar_25k&quot; (wkb_geometry)" autoCommitFeatures="0" destinationLayer="ADMINISTRASIDESA_AR_25K_6f69f3d4_15a2_4744_b176_71fcb6316851">
+    <timeStampFields/>
+  </ProjectGpsSettings>
+</qgis>
